@@ -1,37 +1,28 @@
 fileFormatVersion: 2
-guid: bad1c87ed782a7e4c82311c61a4f3e36
+guid: 657012033dc82c64f9347a69ac4c23a3
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -7824374866466161743
-    second: move-Sheet_0
+      213: -1562054108441736995
+    second: "\u9577\u69CD\u5175 Walk sheet_0"
   - first:
-      213: -6955923784860140390
-    second: move-Sheet_1
+      213: -7608268071958453966
+    second: "\u9577\u69CD\u5175 Walk sheet_1"
   - first:
-      213: 1548335893256095128
-    second: move-Sheet_2
+      213: -1311085895127259017
+    second: "\u9577\u69CD\u5175 Walk sheet_2"
   - first:
-      213: -1507905449735006876
-    second: move-Sheet_3
+      213: -3136942908487498191
+    second: "\u9577\u69CD\u5175 Walk sheet_3"
   - first:
-      213: 7142436460129427990
-    second: move-Sheet_4
+      213: -1699428678490275061
+    second: "\u9577\u69CD\u5175 Walk sheet_4"
   - first:
-      213: -4660438742164932409
-    second: move-Sheet_5
+      213: -9185149141573870147
+    second: "\u9577\u69CD\u5175 Walk sheet_5"
   - first:
-      213: -5288618178153103036
-    second: move-Sheet_6
-  - first:
-      213: -877116783703147786
-    second: move-Sheet_7
-  - first:
-      213: 9135863855945539633
-    second: move-Sheet_8
-  - first:
-      213: 8539365657368846541
-    second: move-Sheet_9
+      213: 6152748054094624708
+    second: "\u9577\u69CD\u5175 Walk sheet_6"
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -78,7 +69,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 50
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -127,221 +118,155 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: move-Sheet_0
+      name: Lancer Walk sheet_0
       rect:
         serializedVersion: 2
-        x: 21
-        y: 10
-        width: 313
-        height: 328
+        x: 145
+        y: 25
+        width: 200
+        height: 420
       alignment: 9
-      pivot: {x: 0.65, y: 0.05}
+      pivot: {x: 0.6, y: 0.05}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 1bb3ac6a38c3a6390800000000000000
-      internalID: -7824374866466161743
+      spriteID: 4350f2c5eef87f3409fba828fe68d55f
+      internalID: 737778885
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: move-Sheet_1
+      name: Lancer Walk sheet_1
       rect:
         serializedVersion: 2
-        x: 369
-        y: 3
-        width: 313
-        height: 332
+        x: 625
+        y: 25
+        width: 195
+        height: 415
       alignment: 9
-      pivot: {x: 0.65, y: 0.05}
+      pivot: {x: 0.6, y: 0.05}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a9c78b6fb28977f90800000000000000
-      internalID: -6955923784860140390
+      spriteID: e3e4b9542b30ee64e9f378b1c1a56b3b
+      internalID: -706492594
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: move-Sheet_2
+      name: Lancer Walk sheet_2
       rect:
         serializedVersion: 2
-        x: 717
-        y: 2
-        width: 313
-        height: 327
+        x: 1105
+        y: 25
+        width: 195
+        height: 420
       alignment: 9
-      pivot: {x: 0.65, y: 0.05}
+      pivot: {x: 0.6, y: 0.05}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 895448e9a4bcc7510800000000000000
-      internalID: 1548335893256095128
+      spriteID: 04b524726108d8c4284022a790522def
+      internalID: 1692307749
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: move-Sheet_3
+      name: Lancer Walk sheet_3
       rect:
         serializedVersion: 2
-        x: 1073
-        y: 11
-        width: 288
-        height: 330
+        x: 1585
+        y: 25
+        width: 200
+        height: 420
       alignment: 9
-      pivot: {x: 0.65, y: 0.05}
+      pivot: {x: 0.6, y: 0.05}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4655ba19bf7d21be0800000000000000
-      internalID: -1507905449735006876
+      spriteID: b8b0b6e354a9fc045812f780f693b8f3
+      internalID: -864701964
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: move-Sheet_4
+      name: Lancer Walk sheet_4
       rect:
         serializedVersion: 2
-        x: 1421
-        y: 11
-        width: 288
-        height: 325
+        x: 2065
+        y: 25
+        width: 200
+        height: 420
       alignment: 9
-      pivot: {x: 0.65, y: 0.05}
+      pivot: {x: 0.6, y: 0.05}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 61220d44e180f1360800000000000000
-      internalID: 7142436460129427990
+      spriteID: 43f08a69005262748b3e647026305c47
+      internalID: -1892924514
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: move-Sheet_5
+      name: Lancer Walk sheet_5
       rect:
         serializedVersion: 2
-        x: 1770
-        y: 7
-        width: 294
-        height: 332
+        x: 2545
+        y: 25
+        width: 200
+        height: 415
       alignment: 9
-      pivot: {x: 0.65, y: 0.05}
+      pivot: {x: 0.6, y: 0.05}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7c87ac3f7abc25fb0800000000000000
-      internalID: -4660438742164932409
+      spriteID: 4e729132fc75e3b44be66964c36ed2b8
+      internalID: -1034537709
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: move-Sheet_6
+      name: Lancer Walk sheet_6
       rect:
         serializedVersion: 2
-        x: 2118
-        y: 8
-        width: 294
-        height: 336
+        x: 3025
+        y: 25
+        width: 200
+        height: 420
       alignment: 9
-      pivot: {x: 0.65, y: 0.05}
+      pivot: {x: 0.6, y: 0.05}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 441c28a89cd0b96b0800000000000000
-      internalID: -5288618178153103036
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: move-Sheet_7
-      rect:
-        serializedVersion: 2
-        x: 2466
-        y: 8
-        width: 294
-        height: 336
-      alignment: 9
-      pivot: {x: 0.65, y: 0.05}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 6fa37d0beead3d3f0800000000000000
-      internalID: -877116783703147786
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: move-Sheet_8
-      rect:
-        serializedVersion: 2
-        x: 2813
-        y: 11
-        width: 288
-        height: 325
-      alignment: 9
-      pivot: {x: 0.65, y: 0.05}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 130e6f9e5cb19ce70800000000000000
-      internalID: 9135863855945539633
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: move-Sheet_9
-      rect:
-        serializedVersion: 2
-        x: 3161
-        y: 11
-        width: 288
-        height: 320
-      alignment: 9
-      pivot: {x: 0.65, y: 0.05}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: dc0e3a662dbe18670800000000000000
-      internalID: 8539365657368846541
+      spriteID: 93e54d6dd1632f14db2c86b78ac76c87
+      internalID: 376734537
       vertices: []
       indices: 
       edges: []
@@ -350,7 +275,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: f51243acd7b0a9044b0eb47af2f15e69
+    spriteID: 1df39da87e3fc34498bd088b0d767c1c
     internalID: 0
     vertices: []
     indices: 
@@ -360,16 +285,13 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      move-Sheet_0: -7824374866466161743
-      move-Sheet_1: -6955923784860140390
-      move-Sheet_2: 1548335893256095128
-      move-Sheet_3: -1507905449735006876
-      move-Sheet_4: 7142436460129427990
-      move-Sheet_5: -4660438742164932409
-      move-Sheet_6: -5288618178153103036
-      move-Sheet_7: -877116783703147786
-      move-Sheet_8: 9135863855945539633
-      move-Sheet_9: 8539365657368846541
+      Lancer Walk sheet_0: 737778885
+      Lancer Walk sheet_1: -706492594
+      Lancer Walk sheet_2: 1692307749
+      Lancer Walk sheet_3: -864701964
+      Lancer Walk sheet_4: -1892924514
+      Lancer Walk sheet_5: -1034537709
+      Lancer Walk sheet_6: 376734537
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

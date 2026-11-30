@@ -1,34 +1,64 @@
 fileFormatVersion: 2
-guid: 38895c24195fb3a4fada57eb273abdff
+guid: 62d834cc9bf17c448a9f2b374f3ec0d2
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -5965892656687719484
-    second: dead-Sheet_0
+      213: -5680769597411144168
+    second: "\u9577\u69CD\u5175 idle sheet_0"
   - first:
-      213: -2164901213922389267
-    second: dead-Sheet_1
+      213: 3897290066405597405
+    second: "\u9577\u69CD\u5175 idle sheet_1"
   - first:
-      213: 4383519046183800969
-    second: dead-Sheet_2
+      213: -905411332700388884
+    second: "\u9577\u69CD\u5175 idle sheet_2"
   - first:
-      213: -6613962244231860284
-    second: dead-Sheet_3
+      213: -3880636136125776747
+    second: "\u9577\u69CD\u5175 idle sheet_3"
   - first:
-      213: -2677402051787584068
-    second: dead-Sheet_4
+      213: 8208791039525408824
+    second: "\u9577\u69CD\u5175 idle sheet_4"
   - first:
-      213: -8922311722848194405
-    second: dead-Sheet_5
+      213: -1311920203595940843
+    second: "\u9577\u69CD\u5175 idle sheet_5"
   - first:
-      213: -7563980605991462500
-    second: dead-Sheet_6
+      213: -4800854880830365939
+    second: "\u9577\u69CD\u5175 idle sheet_6"
   - first:
-      213: 6892934028762047972
-    second: dead-Sheet_7
+      213: 2511290238203145325
+    second: "\u9577\u69CD\u5175 idle sheet_7"
   - first:
-      213: -7674414301572560310
-    second: dead-Sheet_8
+      213: 66305208131433123
+    second: "\u9577\u69CD\u5175 idle sheet_8"
+  - first:
+      213: 8360415972593671695
+    second: "\u9577\u69CD\u5175 idle sheet_9"
+  - first:
+      213: -5067690004257793586
+    second: "\u9577\u69CD\u5175 idle sheet_10"
+  - first:
+      213: 1683745294976343694
+    second: "\u9577\u69CD\u5175 idle sheet_11"
+  - first:
+      213: 4186544305947542786
+    second: "\u9577\u69CD\u5175 idle sheet_12"
+  - first:
+      213: -5083031989979588253
+    second: "\u9577\u69CD\u5175 idle sheet_13"
+  - first:
+      213: -6640099930627656892
+    second: "\u9577\u69CD\u5175 idle sheet_14"
+  - first:
+      213: -6100387412467800612
+    second: "\u9577\u69CD\u5175 idle sheet_15"
+  - first:
+      213: -382765412322061294
+    second: "\u9577\u69CD\u5175 idle sheet_16"
+  - first:
+      213: -3616305700380687589
+    second: "\u9577\u69CD\u5175 idle sheet_17"
+  - first:
+      213: -6326090204496464277
+    second: "\u9577\u69CD\u5175 idle sheet_18"
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -75,7 +105,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 140
+  spritePixelsToUnits: 50
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -124,199 +154,199 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: dead-Sheet_0
+      name: Lancer  idle sheet_0
       rect:
         serializedVersion: 2
-        x: 72
-        y: 49
-        width: 260
-        height: 496
+        x: 145
+        y: 25
+        width: 195
+        height: 405
       alignment: 9
-      pivot: {x: 0.65, y: 0.05}
+      pivot: {x: 0.6, y: 0.05}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4cb5406cc34e43da0800000000000000
-      internalID: -5965892656687719484
+      spriteID: f633525a02098e34090e59042379dc84
+      internalID: -631512199
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: dead-Sheet_1
+      name: Lancer  idle sheet_1
       rect:
         serializedVersion: 2
-        x: 637
-        y: 49
-        width: 288
-        height: 503
+        x: 625
+        y: 25
+        width: 195
+        height: 415
       alignment: 9
-      pivot: {x: 0.65, y: 0.05}
+      pivot: {x: 0.6, y: 0.05}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: de2185ae0d9b4f1e0800000000000000
-      internalID: -2164901213922389267
+      spriteID: 51e965723fe272444a5648f5c4508f2d
+      internalID: -248813942
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: dead-Sheet_2
+      name: Lancer  idle sheet_2
       rect:
         serializedVersion: 2
-        x: 1200
-        y: 50
-        width: 288
-        height: 509
+        x: 1105
+        y: 25
+        width: 195
+        height: 445
       alignment: 9
-      pivot: {x: 0.65, y: 0.05}
+      pivot: {x: 0.6, y: 0.05}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 980d1fdf85365dc30800000000000000
-      internalID: 4383519046183800969
+      spriteID: 7c624cc6d481c3a44b5868f76607a839
+      internalID: 1892715524
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: dead-Sheet_3
+      name: Lancer  idle sheet_3
       rect:
         serializedVersion: 2
-        x: 1813
-        y: 49
-        width: 360
-        height: 376
-      alignment: 9
-      pivot: {x: 0.65, y: 0.05}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 4cfe6b2916c7634a0800000000000000
-      internalID: -6613962244231860284
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: dead-Sheet_4
-      rect:
-        serializedVersion: 2
-        x: 2376
-        y: 47
-        width: 362
-        height: 374
-      alignment: 9
-      pivot: {x: 0.65, y: 0.05}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: cbd8c46f405f7dad0800000000000000
-      internalID: -2677402051787584068
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: dead-Sheet_5
-      rect:
-        serializedVersion: 2
-        x: 2879
+        x: 1582
         y: 26
-        width: 459
-        height: 222
+        width: 195
+        height: 445
       alignment: 9
-      pivot: {x: 0.65, y: 0.05}
+      pivot: {x: 0.6, y: 0.05}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b907450b2c49d2480800000000000000
-      internalID: -8922311722848194405
+      spriteID: 0e3cb81efc8f46346bb1e66a0b8f9415
+      internalID: -2087099167
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: dead-Sheet_6
+      name: Lancer  idle sheet_4
       rect:
         serializedVersion: 2
-        x: 3442
-        y: 16
-        width: 460
-        height: 220
+        x: 1995
+        y: 25
+        width: 265
+        height: 400
       alignment: 9
-      pivot: {x: 0.65, y: 0.05}
+      pivot: {x: 0.71, y: 0.05}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c995febe6b7570790800000000000000
-      internalID: -7563980605991462500
+      spriteID: 4ad7a640467bb5d478d3ea68005c6033
+      internalID: 219541259
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: dead-Sheet_7
+      name: Lancer  idle sheet_6
       rect:
         serializedVersion: 2
-        x: 4007
-        y: 47
-        width: 452
-        height: 152
+        x: 2475
+        y: 25
+        width: 265
+        height: 400
       alignment: 9
-      pivot: {x: 0.65, y: 0.05}
+      pivot: {x: 0.70548075, y: 0.05}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4e560949afe98af50800000000000000
-      internalID: 6892934028762047972
+      spriteID: fa3e3d1651ca01144b6c18e362b430d8
+      internalID: -1353006108
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: dead-Sheet_8
+      name: Lancer  idle sheet_8
       rect:
         serializedVersion: 2
-        x: 4036
-        y: 11
-        width: 400
-        height: 44
+        x: 2954
+        y: 25
+        width: 266
+        height: 405
       alignment: 9
-      pivot: {x: 0.65, y: 0.05}
+      pivot: {x: 0.7, y: 0.05}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a4a079f7ad00f7590800000000000000
-      internalID: -7674414301572560310
+      spriteID: ee56da317e1cd1e438cf365b484c67e9
+      internalID: 2075636898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lancer  idle sheet_11
+      rect:
+        serializedVersion: 2
+        x: 3429
+        y: 25
+        width: 271
+        height: 405
+      alignment: 9
+      pivot: {x: 0.7, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31d4b0c5e3b4ab04685b436b05932f44
+      internalID: 355172807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lancer  idle sheet_13
+      rect:
+        serializedVersion: 2
+        x: 3905
+        y: 26
+        width: 275
+        height: 405
+      alignment: 9
+      pivot: {x: 0.7, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2519467c9465a514da156533aeb204d5
+      internalID: 328476872
       vertices: []
       indices: 
       edges: []
@@ -325,7 +355,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 788a11b700a36a64f94855dbadb8e037
+    spriteID: 76b7a568f29884b489174a1d88fa6760
     internalID: 0
     vertices: []
     indices: 
@@ -335,15 +365,25 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      dead-Sheet_0: -5965892656687719484
-      dead-Sheet_1: -2164901213922389267
-      dead-Sheet_2: 4383519046183800969
-      dead-Sheet_3: -6613962244231860284
-      dead-Sheet_4: -2677402051787584068
-      dead-Sheet_5: -8922311722848194405
-      dead-Sheet_6: -7563980605991462500
-      dead-Sheet_7: 6892934028762047972
-      dead-Sheet_8: -7674414301572560310
+      Lancer  idle sheet_0: -631512199
+      Lancer  idle sheet_1: -248813942
+      Lancer  idle sheet_10: -175753327
+      Lancer  idle sheet_11: 355172807
+      Lancer  idle sheet_12: -1870909582
+      Lancer  idle sheet_13: 328476872
+      Lancer  idle sheet_14: 600390644
+      Lancer  idle sheet_15: -1629411868
+      Lancer  idle sheet_16: -1011657286
+      Lancer  idle sheet_17: 915258003
+      Lancer  idle sheet_18: -461971430
+      Lancer  idle sheet_2: 1892715524
+      Lancer  idle sheet_3: -2087099167
+      Lancer  idle sheet_4: 219541259
+      Lancer  idle sheet_5: 1000433943
+      Lancer  idle sheet_6: -1353006108
+      Lancer  idle sheet_7: 1901294554
+      Lancer  idle sheet_8: 2075636898
+      Lancer  idle sheet_9: 1126500121
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -1,37 +1,34 @@
 fileFormatVersion: 2
-guid: 5b659dabb4f943a4ab22567dcc8a1c13
+guid: af779bc7f1600bf46a493c739b55bba5
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -2899889342772837336
-    second: get_hit-Sheet_0
+      213: -2171276062507436248
+    second: Enemy Dead Sheet_0
   - first:
-      213: -2965085847397309675
-    second: get_hit-Sheet_1
+      213: -6842520117495027814
+    second: Enemy Dead Sheet_1
   - first:
-      213: -7614316268811668133
-    second: get_hit-Sheet_2
+      213: -3954523827117467373
+    second: Enemy Dead Sheet_2
   - first:
-      213: 8353203741537100098
-    second: get_hit-Sheet_3
+      213: 6136838411823193041
+    second: Enemy Dead Sheet_3
   - first:
-      213: 9112340461198713574
-    second: get_hit-Sheet_4
+      213: -6896700931862981981
+    second: Enemy Dead Sheet_4
   - first:
-      213: -8012795312362012917
-    second: get_hit-Sheet_5
+      213: -25913510258549231
+    second: Enemy Dead Sheet_5
   - first:
-      213: 3389647552635701251
-    second: get_hit-Sheet_6
+      213: -7896415541968945197
+    second: Enemy Dead Sheet_6
   - first:
-      213: -2238035437233831800
-    second: get_hit-Sheet_7
+      213: 2868814867597981000
+    second: Enemy Dead Sheet_7
   - first:
-      213: -4499823298598638170
-    second: get_hit-Sheet_8
-  - first:
-      213: -7396420074518955430
-    second: get_hit-Sheet_9
+      213: 9066770002697300777
+    second: Enemy Dead Sheet_8
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -78,7 +75,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 50
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -127,221 +124,199 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: get_hit-Sheet_0
+      name: Lancer Dead Sheet_0
       rect:
         serializedVersion: 2
-        x: 43
-        y: 5
-        width: 268
-        height: 508
+        x: 377
+        y: 105
+        width: 245
+        height: 405
       alignment: 9
-      pivot: {x: 0.6, y: 0.05}
+      pivot: {x: 0.5425997, y: 0.037463736}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 824851cc10681c7d0800000000000000
-      internalID: -2899889342772837336
+      spriteID: 74db20a6fe4019843b818ce974de19b9
+      internalID: -871112916
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: get_hit-Sheet_1
+      name: Lancer Dead Sheet_1
       rect:
         serializedVersion: 2
-        x: 411
-        y: 5
-        width: 268
-        height: 508
+        x: 1150
+        y: 100
+        width: 355
+        height: 410
       alignment: 9
-      pivot: {x: 0.6, y: 0.05}
+      pivot: {x: 0.4507204, y: 0.036784697}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5136859a126e9d6d0800000000000000
-      internalID: -2965085847397309675
+      spriteID: b368544689271fd46b3d707ae3c04be1
+      internalID: 28259479
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: get_hit-Sheet_2
+      name: Lancer Dead Sheet_2
       rect:
         serializedVersion: 2
-        x: 784
-        y: 6
-        width: 288
-        height: 503
+        x: 1825
+        y: 85
+        width: 570
+        height: 415
       alignment: 9
-      pivot: {x: 0.6, y: 0.05}
+      pivot: {x: 0.45533684, y: 0.0022608745}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b55b00622b3845690800000000000000
-      internalID: -7614316268811668133
+      spriteID: 89163a491cd683c4f9f4ccd42a3f8e59
+      internalID: 758240080
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: get_hit-Sheet_3
+      name: Lancer Dead Sheet_3
       rect:
         serializedVersion: 2
-        x: 1159
-        y: 11
-        width: 296
-        height: 465
+        x: 2430
+        y: 45
+        width: 770
+        height: 410
       alignment: 9
-      pivot: {x: 0.6, y: 0.05}
+      pivot: {x: 0.5200988, y: 0.03}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 24168c6bb8a8ce370800000000000000
-      internalID: 8353203741537100098
+      spriteID: d11f75249118093478fecb1c489a5923
+      internalID: 966323135
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: get_hit-Sheet_4
+      name: Lancer Dead Sheet_4
       rect:
         serializedVersion: 2
-        x: 1527
-        y: 12
-        width: 296
-        height: 468
+        x: 3210
+        y: 45
+        width: 790
+        height: 255
       alignment: 9
-      pivot: {x: 0.6, y: 0.05}
+      pivot: {x: 0.5321369, y: 0.03}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 6e22b26ce59857e70800000000000000
-      internalID: 9112340461198713574
+      spriteID: 0197cee41c2087942b6673f9eb54fa2a
+      internalID: 220161053
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: get_hit-Sheet_5
+      name: Lancer Dead Sheet_5
       rect:
         serializedVersion: 2
-        x: 1881
-        y: 14
-        width: 296
-        height: 464
+        x: 4010
+        y: 45
+        width: 790
+        height: 255
       alignment: 9
-      pivot: {x: 0.6, y: 0.05}
+      pivot: {x: 0.5316456, y: 0.03}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b0f3fb4fd15dcc090800000000000000
-      internalID: -8012795312362012917
+      spriteID: ed82b51c4a88ca94093dfdd539e423de
+      internalID: -540338831
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: get_hit-Sheet_6
+      name: Lancer Dead Sheet_6
       rect:
         serializedVersion: 2
-        x: 2248
-        y: 9
-        width: 272
-        height: 469
+        x: 4810
+        y: 46
+        width: 790
+        height: 255
       alignment: 9
-      pivot: {x: 0.6, y: 0.05}
+      pivot: {x: 0.53169256, y: 0.03}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 3088f907d727a0f20800000000000000
-      internalID: 3389647552635701251
+      spriteID: ca1e7491af5c41d4cae5758978b1a4ff
+      internalID: 1161865021
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: get_hit-Sheet_7
+      name: Lancer Dead Sheet_7
       rect:
         serializedVersion: 2
-        x: 2616
-        y: 11
-        width: 272
-        height: 474
+        x: 5610
+        y: 45
+        width: 790
+        height: 230
       alignment: 9
-      pivot: {x: 0.6, y: 0.05}
+      pivot: {x: 0.5319694, y: 0.03}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 88001f0a0a6e0f0e0800000000000000
-      internalID: -2238035437233831800
+      spriteID: 4e0fe4c6c4bbe854a8015e02620d9a7d
+      internalID: 902447340
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: get_hit-Sheet_8
+      name: Lancer Dead Sheet_8
       rect:
         serializedVersion: 2
-        x: 2987
-        y: 5
-        width: 268
-        height: 501
+        x: 6410
+        y: 45
+        width: 790
+        height: 170
       alignment: 9
-      pivot: {x: 0.6, y: 0.05}
+      pivot: {x: 0.5322482, y: 0.03}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 6ad600f0d8a6d81c0800000000000000
-      internalID: -4499823298598638170
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: get_hit-Sheet_9
-      rect:
-        serializedVersion: 2
-        x: 3355
-        y: 5
-        width: 268
-        height: 508
-      alignment: 9
-      pivot: {x: 0.6, y: 0.05}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: a5abab05123aa5990800000000000000
-      internalID: -7396420074518955430
+      spriteID: c3bd23d5a95f6ae4e82e9cea10d54eb5
+      internalID: -462317871
       vertices: []
       indices: 
       edges: []
@@ -350,7 +325,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 6b10d808e6b4e7340ac45784c47a4548
+    spriteID: 04b52034ffd6545478bc6a699c5e385e
     internalID: 0
     vertices: []
     indices: 
@@ -360,16 +335,15 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      get_hit-Sheet_0: -2899889342772837336
-      get_hit-Sheet_1: -2965085847397309675
-      get_hit-Sheet_2: -7614316268811668133
-      get_hit-Sheet_3: 8353203741537100098
-      get_hit-Sheet_4: 9112340461198713574
-      get_hit-Sheet_5: -8012795312362012917
-      get_hit-Sheet_6: 3389647552635701251
-      get_hit-Sheet_7: -2238035437233831800
-      get_hit-Sheet_8: -4499823298598638170
-      get_hit-Sheet_9: -7396420074518955430
+      Lancer Dead Sheet_0: -871112916
+      Lancer Dead Sheet_1: 28259479
+      Lancer Dead Sheet_2: 758240080
+      Lancer Dead Sheet_3: 966323135
+      Lancer Dead Sheet_4: 220161053
+      Lancer Dead Sheet_5: -540338831
+      Lancer Dead Sheet_6: 1161865021
+      Lancer Dead Sheet_7: 902447340
+      Lancer Dead Sheet_8: -462317871
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
