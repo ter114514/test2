@@ -1,10 +1,9 @@
 using UnityEngine;
 using System.Collections;
-using System.Collections.Generic;
 
 /// <summary>
-/// 吸血技能：對前方敵人傷害 + 吸血值，技能期間 Boss 以外全停（含玩家）。
-/// 施放時播吸血動畫，玩家定住。
+/// 吸血攻擊：對前方敵人施放，讓敵人噴出血珠（之後血珠滯空、可凝結或自動吸收）。
+/// 不時停、不造成傷害、不消耗吸血值。
 /// </summary>
 public class LifeStealSkill : MonoBehaviour, ISkillUISource
 {
@@ -12,17 +11,8 @@ public class LifeStealSkill : MonoBehaviour, ISkillUISource
     [SerializeField] float lockRange = 6f;
     [SerializeField] LayerMask enemyLayer;
 
-    [Header("傷害與吸血")]
-    [SerializeField] float damage = 30f;
-    [SerializeField] float knockbackForce = 3f;
-    [SerializeField] float bloodGain = 40f;
-
-    [Header("時停")]
-    [SerializeField] float pauseDuration = 3f;
-
-    [Header("冷卻與消耗")]
+    [Header("冷卻")]
     [SerializeField] float cooldown = 5f;
-    [SerializeField] float bloodCost = 20f;
 
     [Header("動畫")]
     [SerializeField] Animator animator;
@@ -30,32 +20,19 @@ public class LifeStealSkill : MonoBehaviour, ISkillUISource
 
     [Header("特效（可選）")]
     [SerializeField] GameObject castEffectPrefab;
-    [SerializeField] GameObject hitEffectPrefab;
 
     PlayerInputHandler input;
-    BloodResource blood;
-    PlayerMovement movement;
-    PlayerCombatController combat;
-    PlayerSkillCaster skillCaster;
-    BladeDashSkill dashSkill;
-    Rigidbody2D rb;
-
     float cooldownTimer;
     bool isCasting;
 
+    // ---- ISkillUISource（不消耗吸血值，所以一律足夠）----
     public float CooldownProgress => cooldown > 0 ? Mathf.Clamp01(cooldownTimer / cooldown) : 0;
-    public bool CanUse => cooldownTimer <= 0 && blood != null && blood.CurrentBlood >= bloodCost;
-    public bool HasEnoughBlood => blood != null && blood.CurrentBlood >= bloodCost;
+    public bool CanUse => cooldownTimer <= 0;
+    public bool HasEnoughBlood => true;   // 不消耗吸血值
 
     void Awake()
     {
         input = GetComponent<PlayerInputHandler>();
-        blood = GetComponent<BloodResource>();
-        movement = GetComponent<PlayerMovement>();
-        combat = GetComponent<PlayerCombatController>();
-        skillCaster = GetComponent<PlayerSkillCaster>();
-        dashSkill = GetComponent<BladeDashSkill>();
-        rb = GetComponent<Rigidbody2D>();
         if (animator == null) animator = GetComponentInChildren<Animator>();
     }
 
@@ -78,14 +55,11 @@ public class LifeStealSkill : MonoBehaviour, ISkillUISource
     {
         if (isCasting) return;
         if (cooldownTimer > 0) return;
-        if (blood == null || blood.CurrentBlood < bloodCost) return;
 
         EnemyHealth target = FindTarget();
-        if (target == null) return;
+        if (target == null) return;   // 前方沒敵人不施放
 
-        blood.TryConsume(bloodCost);
         cooldownTimer = cooldown;
-
         StartCoroutine(SkillRoutine(target));
     }
 
@@ -129,73 +103,22 @@ public class LifeStealSkill : MonoBehaviour, ISkillUISource
         transform.localScale = new Vector3(Mathf.Abs(transform.localScale.x) * faceDir,
             transform.localScale.y, transform.localScale.z);
 
-        // ---- 玩家定住（鎖所有操作）----
-        SetPlayerFrozen(true);
-
         if (castEffectPrefab != null)
             Instantiate(castEffectPrefab, transform.position, Quaternion.identity);
 
-        // 時停：暫停 Boss 以外的單位
-        List<IPausable> paused = PauseAllExceptBoss();
+        // 短暫延遲配合動畫出手
+        yield return new WaitForSeconds(0.2f);
 
-        // 傷害
-        Vector2 knockback = new Vector2(faceDir, 0.2f).normalized * knockbackForce;
-        target.TakeDamage(damage, knockback);
-
-        if (hitEffectPrefab != null)
-            Instantiate(hitEffectPrefab, target.transform.position, Quaternion.identity);
-
-        // 敵人噴出血珠（有 BloodDropper 的敵人）
-        var dropper = target.GetComponentInParent<BloodDropper>();
-        if (dropper != null)
-            dropper.Drop();
-        else if (blood != null)
-            blood.Gain(bloodGain);   // 沒掛 BloodDropper 的敵人（例如 Boss）維持原本直接加
-
-        // 時停持續
-        yield return new WaitForSeconds(pauseDuration);
-
-        // 恢復敵人
-        foreach (var p in paused)
-            if (p != null) p.ResumeActions();
-
-        // 解除玩家定住
-        SetPlayerFrozen(false);
-
-        isCasting = false;
-    }
-
-    // 凍結/解凍玩家所有操作
-    void SetPlayerFrozen(bool frozen)
-    {
-        // 停止移動
-        if (rb != null)
-            rb.linearVelocity = Vector2.zero;
-
-        // 停用各操作元件（凍結時停用，解凍時啟用）
-        if (movement != null) movement.enabled = !frozen;
-        if (combat != null) combat.enabled = !frozen;
-        if (skillCaster != null) skillCaster.enabled = !frozen;
-        if (dashSkill != null) dashSkill.enabled = !frozen;
-
-        // 凍結時暫停動畫（可選，讓玩家也定格）
-        // if (animator != null) animator.speed = frozen ? 0 : 1;
-    }
-
-    List<IPausable> PauseAllExceptBoss()
-    {
-        var paused = new List<IPausable>();
-        var all = FindObjectsByType<MonoBehaviour>(FindObjectsSortMode.None);
-
-        foreach (var mb in all)
+        // 敵人噴血珠（唯一效果，不傷害、不時停、不消耗）
+        if (target != null)
         {
-            if (mb is IPausable p && !p.IsBoss)
-            {
-                p.PauseActions();
-                paused.Add(p);
-            }
+            var dropper = target.GetComponentInParent<BloodDropper>();
+            if (dropper != null)
+                dropper.Drop();
         }
-        return paused;
+
+        yield return new WaitForSeconds(0.2f);
+        isCasting = false;
     }
 
     void OnDrawGizmosSelected()

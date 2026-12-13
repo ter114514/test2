@@ -1,20 +1,24 @@
 using UnityEngine;
 
+/// <summary>
+/// 血珠掉落器。掛在敵人身上，吸血攻擊時噴出指定數量的血珠。
+/// 不同敵人設不同 orbCount（長槍兵 15、史萊姆 5）。
+/// </summary>
 public class BloodDropper : MonoBehaviour
 {
+    [Header("血珠")]
     [SerializeField] BloodOrb orbPrefab;
+    [Tooltip("這個敵人噴出的血珠數量（長槍兵 15、史萊姆 5）")]
     [SerializeField] int orbCount = 5;
+
+    [Header("噴出")]
     [Tooltip("血珠左右散開的範圍")]
     [SerializeField] float spreadRange = 2f;
     [SerializeField] float spawnHeightOffset = 0.3f;
 
-    [Header("落地判定")]
-    [Tooltip("只勾地面所在的 Layer")]
-    [SerializeField] LayerMask groundMask;
-    [SerializeField] float groundCheckDistance = 5f;
-
     [Header("特效（可選）")]
     [SerializeField] GameObject spraySprefab;   // 拖入 BloodSpray
+
     /// <summary>吸血攻擊命中時呼叫這個。</summary>
     public void Drop()
     {
@@ -27,21 +31,8 @@ public class BloodDropper : MonoBehaviour
 
         for (int i = 0; i < orbCount; i++)
         {
-            float x = Random.Range(-spreadRange, spreadRange);   // 完全隨機，更散亂
-            Vector2 to = FindGround(from.x + x, from.y);
-
-            var orb = Instantiate(orbPrefab);
-            orb.Launch(from, to);
+            var orb = Instantiate(orbPrefab, from, Quaternion.identity);
+            orb.Burst();   // 噴出 → 滯空閃爍 → 飛向主角或被凝結
         }
-    }
-
-    Vector2 FindGround(float x, float fromY)
-    {
-        var hit = Physics2D.Raycast(new Vector2(x, fromY), Vector2.down,
-                                    groundCheckDistance, groundMask);
-        if (hit.collider != null)
-            return hit.point + Vector2.up * 0.15f;
-
-        return new Vector2(x, transform.position.y);   // 找不到地面就落在敵人腳邊高度
     }
 }

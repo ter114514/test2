@@ -3,7 +3,7 @@ using System.Collections;
 
 /// <summary>
 /// 長槍兵 AI：定點巡邏（端點待機）→ 發現玩家追蹤 → 接近突刺攻擊 → 失去回巡邏。
-/// 配合 EnemyHealth、BloodSplatterSpawner 等。
+/// 配合 EnemyHealth、BloodSplatterSpawner、EnemySlowCheck（血晶體緩速）等。
 /// </summary>
 [RequireComponent(typeof(Rigidbody2D), typeof(EnemyHealth))]
 public class LancerAI : MonoBehaviour
@@ -23,9 +23,7 @@ public class LancerAI : MonoBehaviour
     [SerializeField] float chaseSpeed = 3.5f;
 
     [Header("攻擊")]
-    [Tooltip("攻擊間隔")]
     [SerializeField] float attackCooldown = 1.5f;
-    [Tooltip("攻擊動畫長度（突刺）")]
     [SerializeField] float attackDuration = 1f;
 
     [Header("前方地面偵測（不走出平台）")]
@@ -41,6 +39,7 @@ public class LancerAI : MonoBehaviour
     EnemyHealth health;
     Animator animator;
     Transform player;
+    EnemySlowCheck slowCheck;   // 血晶體緩速
 
     Vector2 patrolOrigin;
     float rightX, leftX;
@@ -50,11 +49,15 @@ public class LancerAI : MonoBehaviour
     bool isAttacking;
     int facingDir = 1;
 
+    // 緩速倍率（沒有 EnemySlowCheck 就是 1）
+    float SlowMult => slowCheck != null ? slowCheck.SlowMultiplier : 1f;
+
     void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
         health = GetComponent<EnemyHealth>();
         animator = GetComponentInChildren<Animator>();
+        slowCheck = GetComponent<EnemySlowCheck>();
 
         patrolOrigin = transform.position;
         rightX = patrolOrigin.x + patrolDistance;
@@ -72,7 +75,7 @@ public class LancerAI : MonoBehaviour
         if (health != null && health.IsDead) return;
 
         if (attackTimer > 0) attackTimer -= Time.deltaTime;
-        if (isAttacking) return;   // 攻擊中不做別的
+        if (isAttacking) return;
 
         UpdateState();
         RunState();
@@ -112,10 +115,8 @@ public class LancerAI : MonoBehaviour
         }
     }
 
-    // ---- 巡邏 ----
     void Patrol()
     {
-        // 到端點或前方沒地面 → 待機轉向
         bool reachedEdge = (patrolDir > 0 && transform.position.x >= rightX)
                         || (patrolDir < 0 && transform.position.x <= leftX);
 
@@ -128,7 +129,7 @@ public class LancerAI : MonoBehaviour
         }
 
         facingDir = patrolDir;
-        rb.linearVelocity = new Vector2(patrolDir * patrolSpeed, rb.linearVelocity.y);
+        rb.linearVelocity = new Vector2(patrolDir * patrolSpeed * SlowMult, rb.linearVelocity.y);
     }
 
     void Wait()
@@ -142,7 +143,6 @@ public class LancerAI : MonoBehaviour
         }
     }
 
-    // ---- 追蹤 ----
     void Chase()
     {
         if (player == null) return;
@@ -151,12 +151,11 @@ public class LancerAI : MonoBehaviour
         facingDir = (int)dir;
 
         if (HasGroundAhead())
-            rb.linearVelocity = new Vector2(dir * chaseSpeed, rb.linearVelocity.y);
+            rb.linearVelocity = new Vector2(dir * chaseSpeed * SlowMult, rb.linearVelocity.y);
         else
             rb.linearVelocity = new Vector2(0, rb.linearVelocity.y);
     }
 
-    // ---- 攻擊 ----
     void Attack()
     {
         rb.linearVelocity = new Vector2(0, rb.linearVelocity.y);
