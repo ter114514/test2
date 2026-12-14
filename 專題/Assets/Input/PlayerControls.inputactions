@@ -43,15 +43,6 @@
                     "initialStateCheck": false
                 },
                 {
-                    "name": "Block",
-                    "type": "Button",
-                    "id": "f24bafbb-82f4-4f45-8fea-6288da1ffd55",
-                    "expectedControlType": "",
-                    "processors": "",
-                    "interactions": "",
-                    "initialStateCheck": false
-                },
-                {
                     "name": "UsePotion",
                     "type": "Button",
                     "id": "92daa1b0-9cb5-4cd6-a8c3-3372d22787ec",
@@ -82,6 +73,15 @@
                     "name": "Skill3",
                     "type": "Button",
                     "id": "e3adf08c-abab-4f7a-a194-03a9923fdf22",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "Crystallize",
+                    "type": "Button",
+                    "id": "ecee9f0c-39d1-4b71-8257-688244d02bfd",
                     "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
@@ -157,17 +157,6 @@
                 },
                 {
                     "name": "",
-                    "id": "e42b47f7-8d94-44cd-b3be-a54717621141",
-                    "path": "<Mouse>/rightButton",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "",
-                    "action": "Block",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
                     "id": "6424adc3-b086-4284-a91c-144686df21d1",
                     "path": "<Keyboard>/r",
                     "interactions": "",
@@ -207,6 +196,17 @@
                     "processors": "",
                     "groups": "",
                     "action": "Skill3",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "9465395f-9a28-4784-929a-91662884d36d",
+                    "path": "<Mouse>/rightButton",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Crystallize",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }
