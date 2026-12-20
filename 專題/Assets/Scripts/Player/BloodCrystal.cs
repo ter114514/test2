@@ -3,8 +3,8 @@ using System.Collections;
 using System.Collections.Generic;
 
 /// <summary>
-/// 血晶體。生成播形成動畫，待機上下漂浮，存在 10 秒破裂。周圍緩速。
-/// 引爆時播爆炸動畫 + 傷害周圍敵人。
+/// 血晶體。待機漂浮，存在 10 秒破裂。周圍緩速。
+/// 引爆時不直接傷害，改噴出三個投射物（CrystalShard），方向由玩家朝向決定（只左右）。
 /// </summary>
 [RequireComponent(typeof(Collider2D))]
 public class BloodCrystal : MonoBehaviour
@@ -14,20 +14,25 @@ public class BloodCrystal : MonoBehaviour
     [SerializeField] float fadeTime = 1f;
 
     [Header("待機漂浮")]
-    [Tooltip("上下幅度（世界單位）")]
     [SerializeField] float bobAmplitude = 0.15f;
-    [Tooltip("漂浮速度")]
     [SerializeField] float bobFrequency = 2f;
 
     [Header("緩速")]
     [SerializeField] float slowRange = 2f;
     public float SlowRange => slowRange;
 
-    [Header("爆炸（引爆用）")]
-    [SerializeField] float explodeDamage = 15f;
-    [SerializeField] float explodeRadius = 2f;
-    [SerializeField] float explodeKnockback = 6f;
-    [SerializeField] LayerMask enemyLayer;
+    [Header("引爆噴結晶")]
+    [Tooltip("噴出的碎片投射物 Prefab")]
+    [SerializeField] GameObject shardPrefab;
+    [Tooltip("噴幾個")]
+    [SerializeField] int shardCount = 3;
+    [Tooltip("噴射速度")]
+    [SerializeField] float shardSpeed = 10f;
+    [Tooltip("扇形散開角度（總角度，平均分配）")]
+    [SerializeField] float shardSpread = 50f;
+    [Tooltip("扇形中心仰角（相對水平，正值往上）")]
+    [SerializeField] float shardBaseAngle = 20f;
+    [Tooltip("爆炸動畫長度（播完消失）")]
     [SerializeField] float explodeAnimTime = 0.5f;
 
     public static readonly List<BloodCrystal> ActiveCrystals = new List<BloodCrystal>();
@@ -38,8 +43,8 @@ public class BloodCrystal : MonoBehaviour
     bool exploding;
     SpriteRenderer sr;
     Rigidbody2D rb;
+    Transform player;
 
-    // 漂浮用
     Vector3 bobCenter;
     float bobSeed;
     bool bobbing = true;
@@ -53,13 +58,14 @@ public class BloodCrystal : MonoBehaviour
         rb = GetComponent<Rigidbody2D>();
         GetComponent<Collider2D>().isTrigger = true;
         if (rb != null) rb.gravityScale = 0f;
+
+        var p = GameObject.FindWithTag("Player");
+        if (p != null) player = p.transform;
     }
 
     void OnEnable()
     {
         if (!ActiveCrystals.Contains(this)) ActiveCrystals.Add(this);
-
-        // 以生成位置為漂浮中心，隨機相位讓多顆晶體不同步
         bobCenter = transform.position;
         bobSeed = Random.value * Mathf.PI * 2f;
     }
@@ -70,7 +76,6 @@ public class BloodCrystal : MonoBehaviour
     {
         if (breaking || exploding) return;
 
-        // 待機上下漂浮
         if (bobbing)
         {
             float offsetY = Mathf.Sin(Time.time * bobFrequency + bobSeed) * bobAmplitude;
@@ -81,16 +86,13 @@ public class BloodCrystal : MonoBehaviour
         if (timer >= lifetime) StartCoroutine(BreakRoutine());
     }
 
-    // ---- 引爆 ----
+    // ---- 引爆：噴三個投射物（不直接傷害）----
     public void Explode()
     {
         if (exploding || breaking) return;
         exploding = true;
-        bobbing = false;   // 停止漂浮
-
-        // 立刻移出緩速清單，爆炸瞬間就停止減速
+        bobbing = false;
         ActiveCrystals.Remove(this);
-
         StartCoroutine(ExplodeRoutine());
     }
 
@@ -98,32 +100,53 @@ public class BloodCrystal : MonoBehaviour
     {
         if (animator != null) animator.SetTrigger("Explode");
 
-        Collider2D[] hits = Physics2D.OverlapCircleAll(transform.position, explodeRadius, enemyLayer);
-        Debug.Log($"[晶體爆炸] enemyLayer 範圍內抓到 {hits.Length} 個 Collider，explodeRadius={explodeRadius}");
-
-        foreach (var hit in hits)
-        {
-            if (hit.TryGetComponent<IDamageable>(out var dmg))
-            {
-                Vector2 dir = (hit.transform.position - transform.position).normalized;
-                dmg.TakeDamage(explodeDamage, dir * explodeKnockback);
-                Debug.Log($"[晶體爆炸] 對 {hit.name} 造成 {explodeDamage} 傷害");
-            }
-            else
-            {
-                Debug.Log($"[晶體爆炸] {hit.name} 沒有 IDamageable，沒傷害");
-            }
-        }
+        SpawnShards();
 
         yield return new WaitForSeconds(explodeAnimTime);
         Destroy(gameObject);
+    }
+
+    void SpawnShards()
+    {
+        if (shardPrefab == null)
+        {
+            Debug.LogWarning("[血晶體] shardPrefab 沒填，無法噴結晶");
+            return;
+        }
+
+        // 玩家朝向（只看左右）：玩家在晶體右邊→往右(1)，否則往左(-1)
+        int dir = 1;
+        if (player != null)
+            dir = player.position.x >= transform.position.x ? 1 : -1;
+
+        // 扇形：以 shardBaseAngle 為中心，總展開 shardSpread，平均分 shardCount 個
+        float startAngle = shardBaseAngle - shardSpread * 0.5f;
+        float step = shardCount > 1 ? shardSpread / (shardCount - 1) : 0f;
+
+        for (int i = 0; i < shardCount; i++)
+        {
+            float angleDeg = startAngle + step * i;      // 仰角
+            float rad = angleDeg * Mathf.Deg2Rad;
+
+            // 水平分量乘朝向(左右)，垂直分量往上
+            Vector2 vel = new Vector2(
+                Mathf.Cos(rad) * dir,
+                Mathf.Sin(rad)
+            ) * shardSpeed;
+
+            GameObject go = Instantiate(shardPrefab, transform.position, Quaternion.identity);
+            if (go.TryGetComponent<CrystalShard>(out var shard))
+                shard.Launch(vel);
+            else if (go.TryGetComponent<Rigidbody2D>(out var srb))
+                srb.linearVelocity = vel;   // 沒掛 CrystalShard 也給速度
+        }
     }
 
     // ---- 自然破裂 ----
     IEnumerator BreakRoutine()
     {
         breaking = true;
-        bobbing = false;   // 停止漂浮
+        bobbing = false;
         ActiveCrystals.Remove(this);
         if (animator != null) animator.SetBool("IsBreaking", true);
         if (rb != null) rb.gravityScale = 1f;
@@ -147,7 +170,5 @@ public class BloodCrystal : MonoBehaviour
     {
         Gizmos.color = new Color(0.5f, 0.5f, 1f, 0.5f);
         Gizmos.DrawWireSphere(transform.position, slowRange);
-        Gizmos.color = new Color(1, 0.3f, 0, 0.5f);
-        Gizmos.DrawWireSphere(transform.position, explodeRadius);
     }
 }

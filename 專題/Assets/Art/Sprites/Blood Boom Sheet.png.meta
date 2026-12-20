@@ -1,0 +1,1521 @@
+fileFormatVersion: 2
+guid: e4b3a6e4376e8624fb4c1e2dc9fd31ee
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2206689107598845287
+    second: Blood Boom Sheet_0
+  - first:
+      213: -3795344953927522158
+    second: Blood Boom Sheet_1
+  - first:
+      213: -5997508601731831940
+    second: Blood Boom Sheet_2
+  - first:
+      213: -402760772062938459
+    second: Blood Boom Sheet_3
+  - first:
+      213: 4048230307617207284
+    second: Blood Boom Sheet_4
+  - first:
+      213: -8584785967310973009
+    second: Blood Boom Sheet_5
+  - first:
+      213: -9098693603806358867
+    second: Blood Boom Sheet_6
+  - first:
+      213: -3610360796941093853
+    second: Blood Boom Sheet_7
+  - first:
+      213: -4896126705551710324
+    second: Blood Boom Sheet_8
+  - first:
+      213: 6614796663836116566
+    second: Blood Boom Sheet_9
+  - first:
+      213: 9131900263617771669
+    second: Blood Boom Sheet_10
+  - first:
+      213: -673102176816317389
+    second: Blood Boom Sheet_11
+  - first:
+      213: 2995505819154467525
+    second: Blood Boom Sheet_12
+  - first:
+      213: 4099735896777570685
+    second: Blood Boom Sheet_13
+  - first:
+      213: 8562162425363722740
+    second: Blood Boom Sheet_14
+  - first:
+      213: 1481622889901693843
+    second: Blood Boom Sheet_15
+  - first:
+      213: -2586903066823765366
+    second: Blood Boom Sheet_16
+  - first:
+      213: 399901366648182612
+    second: Blood Boom Sheet_17
+  - first:
+      213: 2057742454342020936
+    second: Blood Boom Sheet_18
+  - first:
+      213: -5031133987634489981
+    second: Blood Boom Sheet_19
+  - first:
+      213: -6791237720618664127
+    second: Blood Boom Sheet_20
+  - first:
+      213: 9134711136225693074
+    second: Blood Boom Sheet_21
+  - first:
+      213: 224951294621971559
+    second: Blood Boom Sheet_22
+  - first:
+      213: 6602188900072325205
+    second: Blood Boom Sheet_23
+  - first:
+      213: -6693980055708895158
+    second: Blood Boom Sheet_24
+  - first:
+      213: -6769315085270290808
+    second: Blood Boom Sheet_25
+  - first:
+      213: -1467840033135573773
+    second: Blood Boom Sheet_26
+  - first:
+      213: -243724017832848881
+    second: Blood Boom Sheet_27
+  - first:
+      213: 3298943059131799423
+    second: Blood Boom Sheet_28
+  - first:
+      213: 6994084629012693141
+    second: Blood Boom Sheet_29
+  - first:
+      213: 1914263570316888722
+    second: Blood Boom Sheet_30
+  - first:
+      213: -5950626818964561651
+    second: Blood Boom Sheet_31
+  - first:
+      213: 5703170313642726937
+    second: Blood Boom Sheet_32
+  - first:
+      213: -4525603322497882162
+    second: Blood Boom Sheet_33
+  - first:
+      213: 2993340453437372751
+    second: Blood Boom Sheet_34
+  - first:
+      213: 2978663605961040675
+    second: Blood Boom Sheet_35
+  - first:
+      213: 2907410071480179440
+    second: Blood Boom Sheet_36
+  - first:
+      213: 2670101763478806348
+    second: Blood Boom Sheet_37
+  - first:
+      213: -5818848829172911531
+    second: Blood Boom Sheet_38
+  - first:
+      213: 3433727717075840063
+    second: Blood Boom Sheet_39
+  - first:
+      213: -1720277410123181345
+    second: Blood Boom Sheet_40
+  - first:
+      213: -6166455693520631150
+    second: Blood Boom Sheet_41
+  - first:
+      213: -2661182423062240590
+    second: Blood Boom Sheet_42
+  - first:
+      213: 4778900473808200873
+    second: Blood Boom Sheet_43
+  - first:
+      213: 1605823457874626886
+    second: Blood Boom Sheet_44
+  - first:
+      213: -867203465373889507
+    second: Blood Boom Sheet_45
+  - first:
+      213: 6274675589695027836
+    second: Blood Boom Sheet_46
+  - first:
+      213: 1805686828739706933
+    second: Blood Boom Sheet_47
+  - first:
+      213: 1963527564280990302
+    second: Blood Boom Sheet_48
+  - first:
+      213: -2620193914645031732
+    second: Blood Boom Sheet_49
+  - first:
+      213: -8103876214412072943
+    second: Blood Boom Sheet_50
+  - first:
+      213: 7366536962888095165
+    second: Blood Boom Sheet_51
+  - first:
+      213: 8829706051694770742
+    second: Blood Boom Sheet_52
+  - first:
+      213: -9142692670343991056
+    second: Blood Boom Sheet_53
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Blood Boom Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 5741
+        y: 515
+        width: 32
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99ad8dbb2f34061e0800000000000000
+      internalID: -2206689107598845287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood Boom Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 6137
+        y: 521
+        width: 62
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 298241d7fd9345bc0800000000000000
+      internalID: -3795344953927522158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood Boom Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 6413
+        y: 545
+        width: 32
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c77ac60f3b194cca0800000000000000
+      internalID: -5997508601731831940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood Boom Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 6779
+        y: 551
+        width: 62
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aaf9b3363b196af0800000000000000
+      internalID: -402760772062938459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood Boom Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 7085
+        y: 575
+        width: 32
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f37e7e24043e2830800000000000000
+      internalID: 4048230307617207284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood Boom Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 7271
+        y: 539
+        width: 56
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa7dba995a6bcd880800000000000000
+      internalID: -8584785967310973009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood Boom Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 4181
+        y: 155
+        width: 374
+        height: 398
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da2d001df52fab180800000000000000
+      internalID: -9098693603806358867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood Boom Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 4997
+        y: 461
+        width: 140
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3247453dbfb65edc0800000000000000
+      internalID: -3610360796941093853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood Boom Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 5495
+        y: 491
+        width: 62
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c87694cb3b67d0cb0800000000000000
+      internalID: -4896126705551710324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood Boom Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 5687
+        y: 551
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6560461e48a7ccb50800000000000000
+      internalID: 6614796663836116566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood Boom Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 6569
+        y: 509
+        width: 56
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 598bb3928e60bbe70800000000000000
+      internalID: 9131900263617771669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood Boom Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 3521
+        y: 167
+        width: 350
+        height: 368
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33c325de229a8a6f0800000000000000
+      internalID: -673102176816317389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood Boom Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 4979
+        y: 527
+        width: 26
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ca4151fbac229920800000000000000
+      internalID: 2995505819154467525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood Boom Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 5723
+        y: 533
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d793858a31035e830800000000000000
+      internalID: 4099735896777570685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood Boom Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 4853
+        y: 131
+        width: 386
+        height: 392
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f170019c59e2d670800000000000000
+      internalID: 8562162425363722740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood Boom Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 5645
+        y: 497
+        width: 26
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39b9dab1b28cf8410800000000000000
+      internalID: 1481622889901693843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood Boom Sheet_16
+      rect:
+        serializedVersion: 2
+        x: 5687
+        y: 479
+        width: 128
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a82d991ed59791cd0800000000000000
+      internalID: -2586903066823765366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood Boom Sheet_17
+      rect:
+        serializedVersion: 2
+        x: 5867
+        y: 479
+        width: 56
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45712489c2cbc8500800000000000000
+      internalID: 399901366648182612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood Boom Sheet_18
+      rect:
+        serializedVersion: 2
+        x: 5831
+        y: 479
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84feb4e1cd19e8c10800000000000000
+      internalID: 2057742454342020936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood Boom Sheet_19
+      rect:
+        serializedVersion: 2
+        x: 5561
+        y: 179
+        width: 338
+        height: 284
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 385d6a95b42dd2ab0800000000000000
+      internalID: -5031133987634489981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood Boom Sheet_20
+      rect:
+        serializedVersion: 2
+        x: 5567
+        y: 437
+        width: 44
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14f7a4d464da0c1a0800000000000000
+      internalID: -6791237720618664127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood Boom Sheet_21
+      rect:
+        serializedVersion: 2
+        x: 5891
+        y: 455
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29d8980716305ce70800000000000000
+      internalID: 9134711136225693074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood Boom Sheet_22
+      rect:
+        serializedVersion: 2
+        x: 2945
+        y: 251
+        width: 170
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 764f4b7b2003f1300800000000000000
+      internalID: 224951294621971559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood Boom Sheet_23
+      rect:
+        serializedVersion: 2
+        x: 2975
+        y: 425
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55086d023dfaf9b50800000000000000
+      internalID: 6602188900072325205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood Boom Sheet_24
+      rect:
+        serializedVersion: 2
+        x: 5843
+        y: 347
+        width: 62
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a48fbe50b943a13a0800000000000000
+      internalID: -6693980055708895158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood Boom Sheet_25
+      rect:
+        serializedVersion: 2
+        x: 5915
+        y: 425
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88e65c99bcf8e02a0800000000000000
+      internalID: -6769315085270290808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood Boom Sheet_26
+      rect:
+        serializedVersion: 2
+        x: 2921
+        y: 383
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f44bdd444f21abe0800000000000000
+      internalID: -1467840033135573773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood Boom Sheet_27
+      rect:
+        serializedVersion: 2
+        x: 5537
+        y: 377
+        width: 32
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0297dd0c4e1e9cf0800000000000000
+      internalID: -243724017832848881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood Boom Sheet_28
+      rect:
+        serializedVersion: 2
+        x: 6317
+        y: 281
+        width: 134
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f779ac5db3338cd20800000000000000
+      internalID: 3298943059131799423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood Boom Sheet_29
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 290
+        width: 50
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5904251f9eaff0160800000000000000
+      internalID: 6994084629012693141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood Boom Sheet_30
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 290
+        width: 50
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29a85333394d09a10800000000000000
+      internalID: 1914263570316888722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood Boom Sheet_31
+      rect:
+        serializedVersion: 2
+        x: 1652
+        y: 290
+        width: 50
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0164b89f602b6da0800000000000000
+      internalID: -5950626818964561651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood Boom Sheet_32
+      rect:
+        serializedVersion: 2
+        x: 2321
+        y: 290
+        width: 56
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9165a3efe2bb52f40800000000000000
+      internalID: 5703170313642726937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood Boom Sheet_33
+      rect:
+        serializedVersion: 2
+        x: 2933
+        y: 359
+        width: 20
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec7af2081c3d131c0800000000000000
+      internalID: -4525603322497882162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood Boom Sheet_34
+      rect:
+        serializedVersion: 2
+        x: 5237
+        y: 341
+        width: 8
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f49f0f2784b7a8920800000000000000
+      internalID: 2993340453437372751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood Boom Sheet_35
+      rect:
+        serializedVersion: 2
+        x: 5483
+        y: 287
+        width: 68
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32321ba94c6565920800000000000000
+      internalID: 2978663605961040675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood Boom Sheet_36
+      rect:
+        serializedVersion: 2
+        x: 7007
+        y: 299
+        width: 98
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fa18fe4e02395820800000000000000
+      internalID: 2907410071480179440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood Boom Sheet_37
+      rect:
+        serializedVersion: 2
+        x: 4841
+        y: 155
+        width: 110
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4f5c46386b1e0520800000000000000
+      internalID: 2670101763478806348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood Boom Sheet_38
+      rect:
+        serializedVersion: 2
+        x: 6125
+        y: 287
+        width: 50
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5527377c1db4f3fa0800000000000000
+      internalID: -5818848829172911531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood Boom Sheet_39
+      rect:
+        serializedVersion: 2
+        x: 6767
+        y: 287
+        width: 50
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3ce7bf7a2d07af20800000000000000
+      internalID: 3433727717075840063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood Boom Sheet_40
+      rect:
+        serializedVersion: 2
+        x: 5519
+        y: 227
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd29a765fc85028e0800000000000000
+      internalID: -1720277410123181345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood Boom Sheet_41
+      rect:
+        serializedVersion: 2
+        x: 5543
+        y: 179
+        width: 74
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29a8480d7395c6aa0800000000000000
+      internalID: -6166455693520631150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood Boom Sheet_42
+      rect:
+        serializedVersion: 2
+        x: 5897
+        y: 233
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b2acde8fa4911bd0800000000000000
+      internalID: -2661182423062240590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood Boom Sheet_43
+      rect:
+        serializedVersion: 2
+        x: 5495
+        y: 125
+        width: 62
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a4a84649a0125240800000000000000
+      internalID: 4778900473808200873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood Boom Sheet_44
+      rect:
+        serializedVersion: 2
+        x: 5675
+        y: 143
+        width: 62
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6494b9a4de7094610800000000000000
+      internalID: 1605823457874626886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood Boom Sheet_45
+      rect:
+        serializedVersion: 2
+        x: 5765
+        y: 167
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1cc66afa0317f3f0800000000000000
+      internalID: -867203465373889507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood Boom Sheet_46
+      rect:
+        serializedVersion: 2
+        x: 5867
+        y: 131
+        width: 68
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7a36944430241750800000000000000
+      internalID: 6274675589695027836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood Boom Sheet_47
+      rect:
+        serializedVersion: 2
+        x: 5735
+        y: 101
+        width: 44
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 530c1a29a961f0910800000000000000
+      internalID: 1805686828739706933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood Boom Sheet_48
+      rect:
+        serializedVersion: 2
+        x: 6137
+        y: 95
+        width: 62
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5a08af9ae9df3b10800000000000000
+      internalID: 1963527564280990302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood Boom Sheet_49
+      rect:
+        serializedVersion: 2
+        x: 6407
+        y: 71
+        width: 32
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc451fa548333abd0800000000000000
+      internalID: -2620193914645031732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood Boom Sheet_50
+      rect:
+        serializedVersion: 2
+        x: 6569
+        y: 101
+        width: 68
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1182b38e48f398f80800000000000000
+      internalID: -8103876214412072943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood Boom Sheet_51
+      rect:
+        serializedVersion: 2
+        x: 6779
+        y: 65
+        width: 62
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db5dab196523b3660800000000000000
+      internalID: 7366536962888095165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood Boom Sheet_52
+      rect:
+        serializedVersion: 2
+        x: 7271
+        y: 71
+        width: 68
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63a326a4fda698a70800000000000000
+      internalID: 8829706051694770742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood Boom Sheet_53
+      rect:
+        serializedVersion: 2
+        x: 7079
+        y: 41
+        width: 32
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f03495d471ae1180800000000000000
+      internalID: -9142692670343991056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Blood Boom Sheet_0: -2206689107598845287
+      Blood Boom Sheet_1: -3795344953927522158
+      Blood Boom Sheet_10: 9131900263617771669
+      Blood Boom Sheet_11: -673102176816317389
+      Blood Boom Sheet_12: 2995505819154467525
+      Blood Boom Sheet_13: 4099735896777570685
+      Blood Boom Sheet_14: 8562162425363722740
+      Blood Boom Sheet_15: 1481622889901693843
+      Blood Boom Sheet_16: -2586903066823765366
+      Blood Boom Sheet_17: 399901366648182612
+      Blood Boom Sheet_18: 2057742454342020936
+      Blood Boom Sheet_19: -5031133987634489981
+      Blood Boom Sheet_2: -5997508601731831940
+      Blood Boom Sheet_20: -6791237720618664127
+      Blood Boom Sheet_21: 9134711136225693074
+      Blood Boom Sheet_22: 224951294621971559
+      Blood Boom Sheet_23: 6602188900072325205
+      Blood Boom Sheet_24: -6693980055708895158
+      Blood Boom Sheet_25: -6769315085270290808
+      Blood Boom Sheet_26: -1467840033135573773
+      Blood Boom Sheet_27: -243724017832848881
+      Blood Boom Sheet_28: 3298943059131799423
+      Blood Boom Sheet_29: 6994084629012693141
+      Blood Boom Sheet_3: -402760772062938459
+      Blood Boom Sheet_30: 1914263570316888722
+      Blood Boom Sheet_31: -5950626818964561651
+      Blood Boom Sheet_32: 5703170313642726937
+      Blood Boom Sheet_33: -4525603322497882162
+      Blood Boom Sheet_34: 2993340453437372751
+      Blood Boom Sheet_35: 2978663605961040675
+      Blood Boom Sheet_36: 2907410071480179440
+      Blood Boom Sheet_37: 2670101763478806348
+      Blood Boom Sheet_38: -5818848829172911531
+      Blood Boom Sheet_39: 3433727717075840063
+      Blood Boom Sheet_4: 4048230307617207284
+      Blood Boom Sheet_40: -1720277410123181345
+      Blood Boom Sheet_41: -6166455693520631150
+      Blood Boom Sheet_42: -2661182423062240590
+      Blood Boom Sheet_43: 4778900473808200873
+      Blood Boom Sheet_44: 1605823457874626886
+      Blood Boom Sheet_45: -867203465373889507
+      Blood Boom Sheet_46: 6274675589695027836
+      Blood Boom Sheet_47: 1805686828739706933
+      Blood Boom Sheet_48: 1963527564280990302
+      Blood Boom Sheet_49: -2620193914645031732
+      Blood Boom Sheet_5: -8584785967310973009
+      Blood Boom Sheet_50: -8103876214412072943
+      Blood Boom Sheet_51: 7366536962888095165
+      Blood Boom Sheet_52: 8829706051694770742
+      Blood Boom Sheet_53: -9142692670343991056
+      Blood Boom Sheet_6: -9098693603806358867
+      Blood Boom Sheet_7: -3610360796941093853
+      Blood Boom Sheet_8: -4896126705551710324
+      Blood Boom Sheet_9: 6614796663836116566
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

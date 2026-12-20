@@ -169,13 +169,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   lifetime: 10
   fadeTime: 1
+  bobAmplitude: 0.15
+  bobFrequency: 2
   slowRange: 2
-  explodeDamage: 15
-  explodeRadius: 2
-  explodeKnockback: 6
-  enemyLayer:
-    serializedVersion: 2
-    m_Bits: 256
+  shardPrefab: {fileID: 3224773072175494549, guid: df8e38b289de7b04f8366563d6308d02, type: 3}
+  shardCount: 3
+  shardSpeed: 10
+  shardSpread: 50
+  shardBaseAngle: 20
   explodeAnimTime: 0.5
 --- !u!95 &3112765964366155483
 Animator:

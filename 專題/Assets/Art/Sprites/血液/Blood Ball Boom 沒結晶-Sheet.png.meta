@@ -1,0 +1,497 @@
+fileFormatVersion: 2
+guid: 95c13f5606baaeb4f9bb727e6a83e912
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8656149516609433900
+    second: "Blood Ball Boom \u6C92\u7D50\u6676-Sheet_0"
+  - first:
+      213: -6094250273207418354
+    second: "Blood Ball Boom \u6C92\u7D50\u6676-Sheet_1"
+  - first:
+      213: 5812900567870398053
+    second: "Blood Ball Boom \u6C92\u7D50\u6676-Sheet_2"
+  - first:
+      213: -4143966878110833377
+    second: "Blood Ball Boom \u6C92\u7D50\u6676-Sheet_3"
+  - first:
+      213: 3974701457331756358
+    second: "Blood Ball Boom \u6C92\u7D50\u6676-Sheet_4"
+  - first:
+      213: -3513829332506647005
+    second: "Blood Ball Boom \u6C92\u7D50\u6676-Sheet_5"
+  - first:
+      213: -3368800458315573359
+    second: "Blood Ball Boom \u6C92\u7D50\u6676-Sheet_6"
+  - first:
+      213: 7621752871725895647
+    second: "Blood Ball Boom \u6C92\u7D50\u6676-Sheet_7"
+  - first:
+      213: -4569837036275860785
+    second: "Blood Ball Boom \u6C92\u7D50\u6676-Sheet_8"
+  - first:
+      213: -3367071847475787181
+    second: "Blood Ball Boom \u6C92\u7D50\u6676-Sheet_9"
+  - first:
+      213: 2303772945238532162
+    second: "Blood Ball Boom \u6C92\u7D50\u6676-Sheet_10"
+  - first:
+      213: -6859408423493373562
+    second: "Blood Ball Boom \u6C92\u7D50\u6676-Sheet_11"
+  - first:
+      213: 6428638555740235260
+    second: "Blood Ball Boom \u6C92\u7D50\u6676-Sheet_12"
+  - first:
+      213: 1307764258084643031
+    second: "Blood Ball Boom \u6C92\u7D50\u6676-Sheet_13"
+  - first:
+      213: -8756158733942707044
+    second: "Blood Ball Boom \u6C92\u7D50\u6676-Sheet_14"
+  - first:
+      213: -4593979443583058779
+    second: "Blood Ball Boom \u6C92\u7D50\u6676-Sheet_15"
+  - first:
+      213: 2117866045123197950
+    second: "Blood Ball Boom \u6C92\u7D50\u6676-Sheet_16"
+  - first:
+      213: -5641793572937102226
+    second: "Blood Ball Boom \u6C92\u7D50\u6676-Sheet_17"
+  - first:
+      213: 6437464948246460851
+    second: "Blood Ball Boom \u6C92\u7D50\u6676-Sheet_18"
+  - first:
+      213: -8941138735693304897
+    second: "Blood Ball Boom \u6C92\u7D50\u6676-Sheet_19"
+  - first:
+      213: 4286365455457619248
+    second: "Blood Ball Boom \u6C92\u7D50\u6676-Sheet_20"
+  - first:
+      213: 2847446556076454218
+    second: "Blood Ball Boom \u6C92\u7D50\u6676-Sheet_21"
+  - first:
+      213: -7286092859558031540
+    second: "Blood Ball Boom \u6C92\u7D50\u6676-Sheet_22"
+  - first:
+      213: -7318283714200975832
+    second: "Blood Ball Boom \u6C92\u7D50\u6676-Sheet_23"
+  - first:
+      213: 9029425458204130801
+    second: "Blood Ball Boom \u6C92\u7D50\u6676-Sheet_24"
+  - first:
+      213: -6365685893194142472
+    second: "Blood Ball Boom \u6C92\u7D50\u6676-Sheet_25"
+  - first:
+      213: 7166993542297431760
+    second: "Blood Ball Boom \u6C92\u7D50\u6676-Sheet_26"
+  - first:
+      213: -2479973241367015400
+    second: "Blood Ball Boom \u6C92\u7D50\u6676-Sheet_27"
+  - first:
+      213: -957045357763104737
+    second: "Blood Ball Boom \u6C92\u7D50\u6676-Sheet_28"
+  - first:
+      213: -1981532836979134675
+    second: "Blood Ball Boom \u6C92\u7D50\u6676-Sheet_29"
+  - first:
+      213: 2419491196253308218
+    second: "Blood Ball Boom \u6C92\u7D50\u6676-Sheet_30"
+  - first:
+      213: 8764108374703732294
+    second: "Blood Ball Boom \u6C92\u7D50\u6676-Sheet_31"
+  - first:
+      213: 1436339773962158105
+    second: "Blood Ball Boom \u6C92\u7D50\u6676-Sheet_32"
+  - first:
+      213: 4415081735078012086
+    second: "Blood Ball Boom \u6C92\u7D50\u6676-Sheet_33"
+  - first:
+      213: 8924647518632812984
+    second: "Blood Ball Boom \u6C92\u7D50\u6676-Sheet_34"
+  - first:
+      213: -1237981617792725473
+    second: "Blood Ball Boom \u6C92\u7D50\u6676-Sheet_35"
+  - first:
+      213: 1900981193743430241
+    second: "Blood Ball Boom \u6C92\u7D50\u6676-Sheet_36"
+  - first:
+      213: 7416285824126980798
+    second: "Blood Ball Boom \u6C92\u7D50\u6676-Sheet_37"
+  - first:
+      213: -5175504345957247539
+    second: "Blood Ball Boom \u6C92\u7D50\u6676-Sheet_38"
+  - first:
+      213: -3640825256992043827
+    second: "Blood Ball Boom \u6C92\u7D50\u6676-Sheet_39"
+  - first:
+      213: -8337388824323152184
+    second: "Blood Ball Boom \u6C92\u7D50\u6676-Sheet_40"
+  - first:
+      213: -601587502048206095
+    second: "Blood Ball Boom \u6C92\u7D50\u6676-Sheet_41"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 50
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Blood Ball Boom \u6C92\u7D50\u6676-Sheet_0"
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 291
+        width: 48
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c21bc248f12d02870800000000000000
+      internalID: 8656149516609433900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Blood Ball Boom \u6C92\u7D50\u6676-Sheet_1"
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 291
+        width: 48
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e02052d4aafdc6ba0800000000000000
+      internalID: -6094250273207418354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Blood Ball Boom \u6C92\u7D50\u6676-Sheet_2"
+      rect:
+        serializedVersion: 2
+        x: 1653
+        y: 291
+        width: 48
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56ed496b4429ba050800000000000000
+      internalID: 5812900567870398053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Blood Ball Boom \u6C92\u7D50\u6676-Sheet_3"
+      rect:
+        serializedVersion: 2
+        x: 2322
+        y: 291
+        width: 54
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f15283d741cad76c0800000000000000
+      internalID: -4143966878110833377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Blood Ball Boom \u6C92\u7D50\u6676-Sheet_4"
+      rect:
+        serializedVersion: 2
+        x: 2922
+        y: 258
+        width: 192
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64d9c74aae9f82730800000000000000
+      internalID: 3974701457331756358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Blood Ball Boom \u6C92\u7D50\u6676-Sheet_5"
+      rect:
+        serializedVersion: 2
+        x: 3522
+        y: 168
+        width: 348
+        height: 367
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 326e792d6de5c3fc0800000000000000
+      internalID: -3513829332506647005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Blood Ball Boom \u6C92\u7D50\u6676-Sheet_6"
+      rect:
+        serializedVersion: 2
+        x: 4182
+        y: 156
+        width: 372
+        height: 396
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1975de2f4dd9f31d0800000000000000
+      internalID: -3368800458315573359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Blood Ball Boom \u6C92\u7D50\u6676-Sheet_8"
+      rect:
+        serializedVersion: 2
+        x: 5520
+        y: 144
+        width: 402
+        height: 426
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fca7a537d6da490c0800000000000000
+      internalID: -4569837036275860785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Blood Ball Boom \u6C92\u7D50\u6676-Sheet_9"
+      rect:
+        serializedVersion: 2
+        x: 6318
+        y: 282
+        width: 132
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35accf58ef1c541d0800000000000000
+      internalID: -3367071847475787181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Blood Ball Boom \u6C92\u7D50\u6676-Sheet_10"
+      rect:
+        serializedVersion: 2
+        x: 7008
+        y: 300
+        width: 96
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 240291ca945a8ff10800000000000000
+      internalID: 2303772945238532162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Blood Ball Boom \u6C92\u7D50\u6676-Sheet_7"
+      rect:
+        serializedVersion: 2
+        x: 4847
+        y: 150
+        width: 397
+        height: 422
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fd8d0d9c51bfb84a9ca9ec2beef1cd6
+      internalID: 7621752871725895647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 567eb42d0f2550949a1ffe6697ee4129
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Blood Ball Boom \u6C92\u7D50\u6676-Sheet_0": 8656149516609433900
+      "Blood Ball Boom \u6C92\u7D50\u6676-Sheet_1": -6094250273207418354
+      "Blood Ball Boom \u6C92\u7D50\u6676-Sheet_10": 2303772945238532162
+      "Blood Ball Boom \u6C92\u7D50\u6676-Sheet_11": 640635780
+      "Blood Ball Boom \u6C92\u7D50\u6676-Sheet_2": 5812900567870398053
+      "Blood Ball Boom \u6C92\u7D50\u6676-Sheet_3": -4143966878110833377
+      "Blood Ball Boom \u6C92\u7D50\u6676-Sheet_4": 3974701457331756358
+      "Blood Ball Boom \u6C92\u7D50\u6676-Sheet_5": -3513829332506647005
+      "Blood Ball Boom \u6C92\u7D50\u6676-Sheet_6": -3368800458315573359
+      "Blood Ball Boom \u6C92\u7D50\u6676-Sheet_7": 7621752871725895647
+      "Blood Ball Boom \u6C92\u7D50\u6676-Sheet_8": -4569837036275860785
+      "Blood Ball Boom \u6C92\u7D50\u6676-Sheet_9": -3367071847475787181
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

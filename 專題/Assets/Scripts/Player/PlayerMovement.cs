@@ -2,9 +2,9 @@ using UnityEngine;
 using System.Collections;
 
 /// <summary>
-/// 玩家移動系統。訂閱 PlayerInputHandler 的輸入事件，
-/// 在 FixedUpdate 以 Rigidbody2D 做物理移動。
-/// 內建土狼時間、跳躍緩衝、衝刺。
+/// 玩家移動系統。訂閱 PlayerInputHandler 的輸入事件，在 FixedUpdate 以 Rigidbody2D 移動。
+/// 內建土狼時間、跳躍緩衝、衝刺。地面偵測圓圈+射線（斜坡）。
+/// 按跳在地面即刻鎖離地，避免起跳時閃走路動畫。
 /// </summary>
 [RequireComponent(typeof(Rigidbody2D), typeof(PlayerInputHandler))]
 public class PlayerMovement : MonoBehaviour
@@ -24,17 +24,19 @@ public class PlayerMovement : MonoBehaviour
     public float jumpBufferTime = 0.1f;
 
     [Header("衝刺")]
-    [Tooltip("衝刺速度")]
     public float dashForce = 24f;
-    [Tooltip("衝刺持續時間")]
     public float dashDuration = 0.15f;
-    [Tooltip("衝刺冷卻時間")]
     public float dashCooldown = 0.5f;
 
     [Header("地面偵測")]
     public Transform groundCheck;
     public float groundCheckRadius = 0.2f;
+    [Tooltip("斜坡用：圓圈沒偵測到時，往下補一條射線")]
+    public float groundCheckRayExtra = 0.4f;
     public LayerMask groundLayer;
+
+    [Tooltip("起跳後強制離地的時間（避免閃走路）")]
+    public float jumpGroundLock = 0.12f;
 
     Rigidbody2D rb;
     PlayerInputHandler input;
@@ -47,17 +49,20 @@ public class PlayerMovement : MonoBehaviour
     bool jumpHeld;
     int facingDir = 1;
 
-    // 衝刺狀態
     bool isDashing;
     float dashCooldownTimer;
+    float jumpLockTimer;
 
     public bool IsDashing => isDashing;
+    public bool IsGrounded => isGrounded;
+    public float MoveInput => moveInput;
+    public int FacingDir => facingDir;
 
     void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
         input = GetComponent<PlayerInputHandler>();
-        combat = GetComponent<PlayerCombatController>();   // 可能沒有，允許 null
+        combat = GetComponent<PlayerCombatController>();
     }
 
     void OnEnable()
@@ -65,7 +70,7 @@ public class PlayerMovement : MonoBehaviour
         input.OnMove += SetMove;
         input.OnJumpPressed += OnJumpPressed;
         input.OnJumpReleased += OnJumpReleased;
-        input.OnDashPressed += OnDashPressed;   // 訂閱衝刺
+        input.OnDashPressed += OnDashPressed;
     }
 
     void OnDisable()
@@ -82,6 +87,10 @@ public class PlayerMovement : MonoBehaviour
     {
         jumpBufferCounter = jumpBufferTime;
         jumpHeld = true;
+
+        // ★ 在地面（或土狼時間內）按跳 → 立刻鎖離地，動畫馬上切跳躍，不閃走路
+        if (isGrounded || coyoteCounter > 0)
+            jumpLockTimer = jumpGroundLock;
     }
 
     void OnJumpReleased()
@@ -93,15 +102,11 @@ public class PlayerMovement : MonoBehaviour
                 rb.linearVelocity.y * jumpCutMultiplier);
     }
 
-    // ---- 衝刺 ----
-
     void OnDashPressed()
     {
-        // 冷卻中、正在衝刺、或攻擊/防禦硬直中，不能衝
         if (dashCooldownTimer > 0) return;
         if (isDashing) return;
         if (combat != null && combat.IsInHardState) return;
-
         StartCoroutine(DashRoutine());
     }
 
@@ -110,11 +115,10 @@ public class PlayerMovement : MonoBehaviour
         isDashing = true;
         dashCooldownTimer = dashCooldown;
 
-        // 衝刺方向依面向（沒有輸入時用面向，有輸入用輸入方向）
         float dir = Mathf.Abs(moveInput) > 0.01f ? Mathf.Sign(moveInput) : facingDir;
 
         float originalGravity = rb.gravityScale;
-        rb.gravityScale = 0f;                    // 衝刺時無視重力（水平衝）
+        rb.gravityScale = 0f;
 
         float elapsed = 0f;
         while (elapsed < dashDuration)
@@ -124,7 +128,7 @@ public class PlayerMovement : MonoBehaviour
             yield return null;
         }
 
-        rb.gravityScale = originalGravity;       // 還原重力
+        rb.gravityScale = originalGravity;
         isDashing = false;
     }
 
@@ -138,7 +142,6 @@ public class PlayerMovement : MonoBehaviour
     {
         CheckGround();
 
-        // 衝刺中不做一般水平移動（由衝刺協程控制速度）
         if (!isDashing)
         {
             HandleHorizontal();
@@ -157,12 +160,12 @@ public class PlayerMovement : MonoBehaviour
         jumpBufferCounter -= Time.deltaTime;
 
         if (dashCooldownTimer > 0)
-            dashCooldownTimer -= Time.deltaTime;   // 衝刺冷卻倒數
+            dashCooldownTimer -= Time.deltaTime;
     }
 
     void UpdateFacing()
     {
-        if (isDashing) return;   // 衝刺中不改面向
+        if (isDashing) return;
         if (moveInput > 0.01f) facingDir = 1;
         else if (moveInput < -0.01f) facingDir = -1;
         transform.localScale = new Vector3(facingDir, 1, 1);
@@ -170,8 +173,26 @@ public class PlayerMovement : MonoBehaviour
 
     void CheckGround()
     {
-        isGrounded = Physics2D.OverlapCircle(
+        // 起跳鎖定期間強制離地（含按跳當下就鎖）
+        if (jumpLockTimer > 0)
+        {
+            jumpLockTimer -= Time.fixedDeltaTime;
+            isGrounded = false;
+            return;
+        }
+
+        bool circle = Physics2D.OverlapCircle(
             groundCheck.position, groundCheckRadius, groundLayer);
+        if (circle)
+        {
+            isGrounded = true;
+            return;
+        }
+
+        RaycastHit2D hit = Physics2D.Raycast(
+            groundCheck.position, Vector2.down,
+            groundCheckRadius + groundCheckRayExtra, groundLayer);
+        isGrounded = hit.collider != null;
     }
 
     void HandleHorizontal()
@@ -191,6 +212,7 @@ public class PlayerMovement : MonoBehaviour
             rb.linearVelocity = new Vector2(rb.linearVelocity.x, jumpForce);
             jumpBufferCounter = 0;
             coyoteCounter = 0;
+            jumpLockTimer = jumpGroundLock;   // 起跳再確保鎖一次
         }
     }
 
@@ -208,5 +230,8 @@ public class PlayerMovement : MonoBehaviour
         if (groundCheck == null) return;
         Gizmos.color = Color.green;
         Gizmos.DrawWireSphere(groundCheck.position, groundCheckRadius);
+        Gizmos.color = Color.cyan;
+        Gizmos.DrawLine(groundCheck.position,
+            groundCheck.position + Vector3.down * (groundCheckRadius + groundCheckRayExtra));
     }
 }
