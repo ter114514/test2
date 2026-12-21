@@ -4,7 +4,8 @@ using System.Collections.Generic;
 
 /// <summary>
 /// 血晶體。待機漂浮，存在 10 秒破裂。周圍緩速。
-/// 引爆時不直接傷害，改噴出三個投射物（CrystalShard），方向由玩家朝向決定（只左右）。
+/// 引爆時不直接傷害，改噴出三個投射物（CrystalShard），
+/// 方向由玩家角色面向決定（只左右），仰角 -45/0/45。
 /// </summary>
 [RequireComponent(typeof(Collider2D))]
 public class BloodCrystal : MonoBehaviour
@@ -24,14 +25,10 @@ public class BloodCrystal : MonoBehaviour
     [Header("引爆噴結晶")]
     [Tooltip("噴出的碎片投射物 Prefab")]
     [SerializeField] GameObject shardPrefab;
-    [Tooltip("噴幾個")]
-    [SerializeField] int shardCount = 3;
     [Tooltip("噴射速度")]
     [SerializeField] float shardSpeed = 10f;
-    [Tooltip("扇形散開角度（總角度，平均分配）")]
-    [SerializeField] float shardSpread = 50f;
-    [Tooltip("扇形中心仰角（相對水平，正值往上）")]
-    [SerializeField] float shardBaseAngle = 20f;
+    [Tooltip("三個投射物的仰角（相對水平，正值往上）")]
+    [SerializeField] float[] shardAngles = { -45f, 0f, 45f };
     [Tooltip("爆炸動畫長度（播完消失）")]
     [SerializeField] float explodeAnimTime = 0.5f;
 
@@ -43,7 +40,7 @@ public class BloodCrystal : MonoBehaviour
     bool exploding;
     SpriteRenderer sr;
     Rigidbody2D rb;
-    Transform player;
+    PlayerMovement playerMove;
 
     Vector3 bobCenter;
     float bobSeed;
@@ -60,7 +57,7 @@ public class BloodCrystal : MonoBehaviour
         if (rb != null) rb.gravityScale = 0f;
 
         var p = GameObject.FindWithTag("Player");
-        if (p != null) player = p.transform;
+        if (p != null) playerMove = p.GetComponent<PlayerMovement>();
     }
 
     void OnEnable()
@@ -86,7 +83,7 @@ public class BloodCrystal : MonoBehaviour
         if (timer >= lifetime) StartCoroutine(BreakRoutine());
     }
 
-    // ---- 引爆：噴三個投射物（不直接傷害）----
+    // ---- 引爆：噴投射物（不直接傷害）----
     public void Explode()
     {
         if (exploding || breaking) return;
@@ -114,21 +111,17 @@ public class BloodCrystal : MonoBehaviour
             return;
         }
 
-        // 玩家朝向（只看左右）：玩家在晶體右邊→往右(1)，否則往左(-1)
+        // 方向由玩家角色面向決定（1 右 / -1 左）
         int dir = 1;
-        if (player != null)
-            dir = player.position.x >= transform.position.x ? 1 : -1;
+        if (playerMove != null)
+            dir = playerMove.FacingDir >= 0 ? 1 : -1;
 
-        // 扇形：以 shardBaseAngle 為中心，總展開 shardSpread，平均分 shardCount 個
-        float startAngle = shardBaseAngle - shardSpread * 0.5f;
-        float step = shardCount > 1 ? shardSpread / (shardCount - 1) : 0f;
-
-        for (int i = 0; i < shardCount; i++)
+        // 依 shardAngles 噴出，每個角度一個投射物
+        foreach (float angleDeg in shardAngles)
         {
-            float angleDeg = startAngle + step * i;      // 仰角
             float rad = angleDeg * Mathf.Deg2Rad;
 
-            // 水平分量乘朝向(左右)，垂直分量往上
+            // 水平分量乘朝向(左右)，垂直分量照仰角
             Vector2 vel = new Vector2(
                 Mathf.Cos(rad) * dir,
                 Mathf.Sin(rad)
@@ -138,7 +131,7 @@ public class BloodCrystal : MonoBehaviour
             if (go.TryGetComponent<CrystalShard>(out var shard))
                 shard.Launch(vel);
             else if (go.TryGetComponent<Rigidbody2D>(out var srb))
-                srb.linearVelocity = vel;   // 沒掛 CrystalShard 也給速度
+                srb.linearVelocity = vel;
         }
     }
 

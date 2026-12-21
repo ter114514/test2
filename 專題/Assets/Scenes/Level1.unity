@@ -199196,7 +199196,7 @@ SpriteRenderer:
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 2.28, y: 4.1480856}
+  m_Size: {x: 2.32, y: 3.92}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -199530,7 +199530,7 @@ MonoBehaviour:
     m_Bits: 2048
   crystallizeSound: {fileID: 0}
   detonateCost: 10
-  detonateRange: 10
+  detonateRange: 30
   detonateSound: {fileID: 0}
   doubleClickTime: 0.3
 --- !u!1 &1088755222
@@ -390229,6 +390229,14 @@ PrefabInstance:
       propertyPath: m_AnchorMax.y
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 1119959945264290308, guid: bf68096c3bdac4a4785133ad452d30df, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 9d8fc8a2a69d78945834aa40d11775f3, type: 2}
+    - target: {fileID: 1119959945264290308, guid: bf68096c3bdac4a4785133ad452d30df, type: 3}
+      propertyPath: m_hasFontAssetChanged
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 1520432241488906417, guid: bf68096c3bdac4a4785133ad452d30df, type: 3}
       propertyPath: m_Name
       value: SettingsPanel
@@ -390241,8 +390249,24 @@ PrefabInstance:
       propertyPath: m_AnchorMax.y
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 1678524776462880965, guid: bf68096c3bdac4a4785133ad452d30df, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 9d8fc8a2a69d78945834aa40d11775f3, type: 2}
+    - target: {fileID: 1678524776462880965, guid: bf68096c3bdac4a4785133ad452d30df, type: 3}
+      propertyPath: m_hasFontAssetChanged
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 1915290483434810573, guid: bf68096c3bdac4a4785133ad452d30df, type: 3}
       propertyPath: m_AnchorMax.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3451591603168525946, guid: bf68096c3bdac4a4785133ad452d30df, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 9d8fc8a2a69d78945834aa40d11775f3, type: 2}
+    - target: {fileID: 3451591603168525946, guid: bf68096c3bdac4a4785133ad452d30df, type: 3}
+      propertyPath: m_hasFontAssetChanged
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3715042247790547645, guid: bf68096c3bdac4a4785133ad452d30df, type: 3}
@@ -390331,6 +390355,14 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5421620578390080687, guid: bf68096c3bdac4a4785133ad452d30df, type: 3}
       propertyPath: m_AnchorMax.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5896601779156138622, guid: bf68096c3bdac4a4785133ad452d30df, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 9d8fc8a2a69d78945834aa40d11775f3, type: 2}
+    - target: {fileID: 5896601779156138622, guid: bf68096c3bdac4a4785133ad452d30df, type: 3}
+      propertyPath: m_hasFontAssetChanged
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7355907746280016703, guid: bf68096c3bdac4a4785133ad452d30df, type: 3}

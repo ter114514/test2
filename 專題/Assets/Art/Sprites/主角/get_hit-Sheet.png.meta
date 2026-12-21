@@ -67,7 +67,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -102,10 +102,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 16384
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -133,12 +133,12 @@ TextureImporter:
       name: get_hit-Sheet_0
       rect:
         serializedVersion: 2
-        x: 89
-        y: 9
-        width: 382
-        height: 382
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 0
+        width: 480
+        height: 480
+      alignment: 9
+      pivot: {x: 0.7, y: 0.05}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -155,12 +155,12 @@ TextureImporter:
       name: get_hit-Sheet_1
       rect:
         serializedVersion: 2
-        x: 549
-        y: 29
-        width: 382
-        height: 382
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 480
+        y: 0
+        width: 480
+        height: 480
+      alignment: 9
+      pivot: {x: 0.7, y: 0.05}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -177,12 +177,12 @@ TextureImporter:
       name: get_hit-Sheet_2
       rect:
         serializedVersion: 2
-        x: 1009
-        y: 49
-        width: 382
-        height: 382
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 960
+        y: 0
+        width: 480
+        height: 480
+      alignment: 9
+      pivot: {x: 0.7, y: 0.05}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -199,12 +199,12 @@ TextureImporter:
       name: get_hit-Sheet_3
       rect:
         serializedVersion: 2
-        x: 1479
-        y: 19
-        width: 382
-        height: 382
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1440
+        y: 0
+        width: 480
+        height: 480
+      alignment: 9
+      pivot: {x: 0.7, y: 0.05}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -221,12 +221,12 @@ TextureImporter:
       name: get_hit-Sheet_4
       rect:
         serializedVersion: 2
-        x: 1949
-        y: 9
-        width: 382
-        height: 372
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1920
+        y: 0
+        width: 480
+        height: 480
+      alignment: 9
+      pivot: {x: 0.7, y: 0.05}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -243,12 +243,12 @@ TextureImporter:
       name: get_hit-Sheet_5
       rect:
         serializedVersion: 2
-        x: 2419
-        y: 9
-        width: 382
-        height: 382
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 2400
+        y: 0
+        width: 480
+        height: 480
+      alignment: 9
+      pivot: {x: 0.7, y: 0.05}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -265,12 +265,12 @@ TextureImporter:
       name: get_hit-Sheet_6
       rect:
         serializedVersion: 2
-        x: 2889
-        y: 9
-        width: 382
-        height: 382
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 2880
+        y: 0
+        width: 480
+        height: 480
+      alignment: 9
+      pivot: {x: 0.7, y: 0.05}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -287,12 +287,12 @@ TextureImporter:
       name: get_hit-Sheet_7
       rect:
         serializedVersion: 2
-        x: 3419
-        y: 19
-        width: 292
-        height: 342
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 3360
+        y: 0
+        width: 480
+        height: 480
+      alignment: 9
+      pivot: {x: 0.7, y: 0.05}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -309,12 +309,12 @@ TextureImporter:
       name: get_hit-Sheet_8
       rect:
         serializedVersion: 2
-        x: 3909
-        y: 19
-        width: 292
-        height: 342
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 3840
+        y: 0
+        width: 480
+        height: 480
+      alignment: 9
+      pivot: {x: 0.7, y: 0.05}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -331,12 +331,12 @@ TextureImporter:
       name: get_hit-Sheet_9
       rect:
         serializedVersion: 2
-        x: 4439
-        y: 9
-        width: 242
-        height: 362
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 4320
+        y: 0
+        width: 480
+        height: 480
+      alignment: 9
+      pivot: {x: 0.7, y: 0.05}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -353,12 +353,12 @@ TextureImporter:
       name: get_hit-Sheet_10
       rect:
         serializedVersion: 2
-        x: 4919
-        y: 9
-        width: 242
-        height: 372
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 4800
+        y: 0
+        width: 480
+        height: 480
+      alignment: 9
+      pivot: {x: 0.7, y: 0.05}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -375,7 +375,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 6aaa92d2938e1324d8556e91c55f358b
     internalID: 0
     vertices: []
     indices: 

@@ -2,9 +2,8 @@ using UnityEngine;
 using System.Collections;
 
 /// <summary>
-/// 玩家移動系統。訂閱 PlayerInputHandler 的輸入事件，在 FixedUpdate 以 Rigidbody2D 移動。
-/// 內建土狼時間、跳躍緩衝、衝刺。地面偵測圓圈+射線（斜坡）。
-/// 按跳在地面即刻鎖離地，避免起跳時閃走路動畫。
+/// 玩家移動系統。斜坡偵測、起跳鎖離地。
+/// 施放吸血技能（LifeStealSkill.IsCasting）時鎖住移動/跳躍/衝刺/面向。
 /// </summary>
 [RequireComponent(typeof(Rigidbody2D), typeof(PlayerInputHandler))]
 public class PlayerMovement : MonoBehaviour
@@ -31,7 +30,6 @@ public class PlayerMovement : MonoBehaviour
     [Header("地面偵測")]
     public Transform groundCheck;
     public float groundCheckRadius = 0.2f;
-    [Tooltip("斜坡用：圓圈沒偵測到時，往下補一條射線")]
     public float groundCheckRayExtra = 0.4f;
     public LayerMask groundLayer;
 
@@ -41,6 +39,7 @@ public class PlayerMovement : MonoBehaviour
     Rigidbody2D rb;
     PlayerInputHandler input;
     PlayerCombatController combat;
+    LifeStealSkill lifeSteal;         // ★
 
     float moveInput;
     bool isGrounded;
@@ -58,11 +57,15 @@ public class PlayerMovement : MonoBehaviour
     public float MoveInput => moveInput;
     public int FacingDir => facingDir;
 
+    // ★ 施放吸血技能中（鎖移動）
+    bool IsCasting => lifeSteal != null && lifeSteal.IsCasting;
+
     void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
         input = GetComponent<PlayerInputHandler>();
         combat = GetComponent<PlayerCombatController>();
+        lifeSteal = GetComponent<LifeStealSkill>();   // ★
     }
 
     void OnEnable()
@@ -85,10 +88,11 @@ public class PlayerMovement : MonoBehaviour
 
     void OnJumpPressed()
     {
+        if (IsCasting) return;   // ★ 施法中不能跳
+
         jumpBufferCounter = jumpBufferTime;
         jumpHeld = true;
 
-        // ★ 在地面（或土狼時間內）按跳 → 立刻鎖離地，動畫馬上切跳躍，不閃走路
         if (isGrounded || coyoteCounter > 0)
             jumpLockTimer = jumpGroundLock;
     }
@@ -107,6 +111,7 @@ public class PlayerMovement : MonoBehaviour
         if (dashCooldownTimer > 0) return;
         if (isDashing) return;
         if (combat != null && combat.IsInHardState) return;
+        if (IsCasting) return;   // ★ 施法中不能衝刺
         StartCoroutine(DashRoutine());
     }
 
@@ -166,6 +171,7 @@ public class PlayerMovement : MonoBehaviour
     void UpdateFacing()
     {
         if (isDashing) return;
+        if (IsCasting) return;   // ★ 施法中不改面向（技能自己面向目標）
         if (moveInput > 0.01f) facingDir = 1;
         else if (moveInput < -0.01f) facingDir = -1;
         transform.localScale = new Vector3(facingDir, 1, 1);
@@ -173,7 +179,6 @@ public class PlayerMovement : MonoBehaviour
 
     void CheckGround()
     {
-        // 起跳鎖定期間強制離地（含按跳當下就鎖）
         if (jumpLockTimer > 0)
         {
             jumpLockTimer -= Time.fixedDeltaTime;
@@ -197,6 +202,13 @@ public class PlayerMovement : MonoBehaviour
 
     void HandleHorizontal()
     {
+        // ★ 施法中鎖住水平移動（保留垂直，才會正常落下）
+        if (IsCasting)
+        {
+            rb.linearVelocity = new Vector2(0f, rb.linearVelocity.y);
+            return;
+        }
+
         float targetSpeed = moveInput * moveSpeed;
         float speedDiff = targetSpeed - rb.linearVelocity.x;
         float accelRate = Mathf.Abs(targetSpeed) > 0.01f ? acceleration : deceleration;
@@ -212,7 +224,7 @@ public class PlayerMovement : MonoBehaviour
             rb.linearVelocity = new Vector2(rb.linearVelocity.x, jumpForce);
             jumpBufferCounter = 0;
             coyoteCounter = 0;
-            jumpLockTimer = jumpGroundLock;   // 起跳再確保鎖一次
+            jumpLockTimer = jumpGroundLock;
         }
     }
 

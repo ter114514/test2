@@ -2,8 +2,8 @@ using UnityEngine;
 using System.Collections;
 
 /// <summary>
-/// 吸血攻擊：對前方敵人施放，讓敵人噴出血珠（之後血珠滯空、可凝結或自動吸收）。
-/// 不時停、不造成傷害、不消耗吸血值。
+/// 吸血攻擊：對前方敵人施放，讓敵人噴出血珠。
+/// 不時停、不造成傷害、不消耗吸血值。施放期間鎖住移動。
 /// </summary>
 public class LifeStealSkill : MonoBehaviour, ISkillUISource
 {
@@ -25,10 +25,12 @@ public class LifeStealSkill : MonoBehaviour, ISkillUISource
     float cooldownTimer;
     bool isCasting;
 
+    public bool IsCasting => isCasting;   // ★ 公開給 PlayerMovement 讀，施法中鎖移動
+
     // ---- ISkillUISource（不消耗吸血值，所以一律足夠）----
     public float CooldownProgress => cooldown > 0 ? Mathf.Clamp01(cooldownTimer / cooldown) : 0;
     public bool CanUse => cooldownTimer <= 0;
-    public bool HasEnoughBlood => true;   // 不消耗吸血值
+    public bool HasEnoughBlood => true;
 
     void Awake()
     {
@@ -57,7 +59,7 @@ public class LifeStealSkill : MonoBehaviour, ISkillUISource
         if (cooldownTimer > 0) return;
 
         EnemyHealth target = FindTarget();
-        if (target == null) return;   // 前方沒敵人不施放
+        if (target == null) return;
 
         cooldownTimer = cooldown;
         StartCoroutine(SkillRoutine(target));
@@ -94,11 +96,9 @@ public class LifeStealSkill : MonoBehaviour, ISkillUISource
     {
         isCasting = true;
 
-        // 播吸血動畫
         if (animator != null)
             animator.SetTrigger(animTrigger);
 
-        // 面向目標
         float faceDir = Mathf.Sign(target.transform.position.x - transform.position.x);
         transform.localScale = new Vector3(Mathf.Abs(transform.localScale.x) * faceDir,
             transform.localScale.y, transform.localScale.z);
@@ -106,10 +106,8 @@ public class LifeStealSkill : MonoBehaviour, ISkillUISource
         if (castEffectPrefab != null)
             Instantiate(castEffectPrefab, transform.position, Quaternion.identity);
 
-        // 短暫延遲配合動畫出手
-        yield return new WaitForSeconds(0.2f);
+        yield return new WaitForSeconds(0.4f);
 
-        // 敵人噴血珠（唯一效果，不傷害、不時停、不消耗）
         if (target != null)
         {
             var dropper = target.GetComponentInParent<BloodDropper>();

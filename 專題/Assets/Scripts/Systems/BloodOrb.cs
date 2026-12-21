@@ -1,7 +1,7 @@
 using UnityEngine;
 
 /// <summary>
-/// 血珠。噴出後滯空閃爍 1 秒（可凝結窗口），沒被凝結就飛向主角加吸血值。
+/// 血珠。噴出後滯空閃爍 1 秒（可凝結窗口），沒被凝結就飛向主角身體加吸血值。
 /// </summary>
 [RequireComponent(typeof(Collider2D), typeof(Rigidbody2D))]
 public class BloodOrb : MonoBehaviour
@@ -21,6 +21,8 @@ public class BloodOrb : MonoBehaviour
 
     [Header("飛向主角")]
     [SerializeField] float flyToPlayerSpeed = 12f;
+    [Tooltip("瞄準玩家身體的高度偏移（腳底軸心往上到身體中心）")]
+    [SerializeField] float targetYOffset = 0.8f;
 
     enum State { Bursting, Hovering, FlyingToPlayer, Frozen }
     State state = State.Bursting;
@@ -110,14 +112,20 @@ public class BloodOrb : MonoBehaviour
         if (sr != null) sr.enabled = true;
     }
 
+    // 玩家身體中心（腳底軸心往上偏移）
+    Vector3 PlayerTarget =>
+        player.position + Vector3.up * targetYOffset;
+
     void FlyToPlayer()
     {
         if (player == null) { Destroy(gameObject); return; }
 
-        transform.position = Vector3.MoveTowards(
-            transform.position, player.position, flyToPlayerSpeed * Time.deltaTime);
+        Vector3 target = PlayerTarget;   // ★ 瞄準身體中心而非腳底
 
-        if (Vector2.Distance(transform.position, player.position) < 0.5f)
+        transform.position = Vector3.MoveTowards(
+            transform.position, target, flyToPlayerSpeed * Time.deltaTime);
+
+        if (Vector2.Distance(transform.position, target) < 0.5f)
         {
             if (playerBlood != null) playerBlood.Gain(bloodValue);
             Destroy(gameObject);

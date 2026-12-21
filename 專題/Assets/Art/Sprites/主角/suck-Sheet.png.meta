@@ -1,0 +1,723 @@
+fileFormatVersion: 2
+guid: c74b340411cfa514f9634b3c10ee9f71
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -9071937863896100820
+    second: suck-Sheet_0
+  - first:
+      213: 7434371506067959906
+    second: suck-Sheet_1
+  - first:
+      213: -8762320573400702880
+    second: suck-Sheet_2
+  - first:
+      213: 1350144578850758255
+    second: suck-Sheet_3
+  - first:
+      213: -4340718812246056778
+    second: suck-Sheet_4
+  - first:
+      213: -3317469262131054132
+    second: suck-Sheet_5
+  - first:
+      213: -6760422517623848844
+    second: suck-Sheet_6
+  - first:
+      213: 6064795742451155118
+    second: suck-Sheet_7
+  - first:
+      213: -2374595115157263607
+    second: suck-Sheet_8
+  - first:
+      213: 2346146398293094891
+    second: suck-Sheet_9
+  - first:
+      213: 5936477049961242563
+    second: suck-Sheet_10
+  - first:
+      213: 36395047825217650
+    second: suck-Sheet_11
+  - first:
+      213: 5922486717691756098
+    second: suck-Sheet_12
+  - first:
+      213: 4587934683801762105
+    second: suck-Sheet_13
+  - first:
+      213: -3285475237024441695
+    second: suck-Sheet_14
+  - first:
+      213: -6810838347523974428
+    second: suck-Sheet_15
+  - first:
+      213: -8491516737852979339
+    second: suck-Sheet_16
+  - first:
+      213: 8879535460215720068
+    second: suck-Sheet_17
+  - first:
+      213: 1309367038526880485
+    second: suck-Sheet_18
+  - first:
+      213: -3430104541891324024
+    second: suck-Sheet_19
+  - first:
+      213: 6605299472510457540
+    second: suck-Sheet_20
+  - first:
+      213: 2229536992674195637
+    second: suck-Sheet_21
+  - first:
+      213: -6188051006291031413
+    second: suck-Sheet_22
+  - first:
+      213: -2230960853993240132
+    second: suck-Sheet_23
+  - first:
+      213: -6851750464028030290
+    second: suck-Sheet_24
+  - first:
+      213: -500525109865484977
+    second: suck-Sheet_25
+  - first:
+      213: 5397459648006796624
+    second: suck-Sheet_26
+  - first:
+      213: -7232955300418569666
+    second: suck-Sheet_27
+  - first:
+      213: 3310688034797716650
+    second: suck-Sheet_28
+  - first:
+      213: 3904426001659504027
+    second: suck-Sheet_29
+  - first:
+      213: 5227475679524902751
+    second: suck-Sheet_30
+  - first:
+      213: 589344163578469634
+    second: suck-Sheet_31
+  - first:
+      213: 7857992332702035488
+    second: suck-Sheet_32
+  - first:
+      213: -5481415696616078631
+    second: suck-Sheet_33
+  - first:
+      213: -7727966567928420783
+    second: suck-Sheet_34
+  - first:
+      213: 6312232314042654697
+    second: suck-Sheet_35
+  - first:
+      213: -125806165212817566
+    second: suck-Sheet_36
+  - first:
+      213: 752697554504589151
+    second: suck-Sheet_37
+  - first:
+      213: 2042258567142730387
+    second: suck-Sheet_38
+  - first:
+      213: 4616640912578694567
+    second: suck-Sheet_39
+  - first:
+      213: -2624496705074409174
+    second: suck-Sheet_40
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: suck-Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 750
+        height: 480
+      alignment: 9
+      pivot: {x: 0.3, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c209e06f3900a1280800000000000000
+      internalID: -9071937863896100820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suck-Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 0
+        width: 750
+        height: 480
+      alignment: 9
+      pivot: {x: 0.3, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 260777bee713c2760800000000000000
+      internalID: 7434371506067959906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suck-Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 0
+        width: 750
+        height: 480
+      alignment: 9
+      pivot: {x: 0.3, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 060aa5efcdbf56680800000000000000
+      internalID: -8762320573400702880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suck-Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 2250
+        y: 0
+        width: 750
+        height: 480
+      alignment: 9
+      pivot: {x: 0.3, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6e91d1575dacb210800000000000000
+      internalID: 1350144578850758255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suck-Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 3000
+        y: 0
+        width: 750
+        height: 480
+      alignment: 9
+      pivot: {x: 0.3, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b0e7360d3ba2c3c0800000000000000
+      internalID: -4340718812246056778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suck-Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 3750
+        y: 0
+        width: 750
+        height: 480
+      alignment: 9
+      pivot: {x: 0.3, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc9b665684bf5f1d0800000000000000
+      internalID: -3317469262131054132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suck-Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 4500
+        y: 0
+        width: 750
+        height: 480
+      alignment: 9
+      pivot: {x: 0.3, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4708a79d9872e22a0800000000000000
+      internalID: -6760422517623848844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suck-Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 5250
+        y: 0
+        width: 750
+        height: 480
+      alignment: 9
+      pivot: {x: 0.3, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea04a18589b7a2450800000000000000
+      internalID: 6064795742451155118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suck-Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 6000
+        y: 0
+        width: 750
+        height: 480
+      alignment: 9
+      pivot: {x: 0.3, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90b6cabe25ebb0fd0800000000000000
+      internalID: -2374595115157263607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suck-Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 6750
+        y: 0
+        width: 750
+        height: 480
+      alignment: 9
+      pivot: {x: 0.3, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be1725508bf2f8020800000000000000
+      internalID: 2346146398293094891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suck-Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 7500
+        y: 0
+        width: 750
+        height: 480
+      alignment: 9
+      pivot: {x: 0.3, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cfd2349c6a926250800000000000000
+      internalID: 5936477049961242563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suck-Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 8250
+        y: 0
+        width: 750
+        height: 480
+      alignment: 9
+      pivot: {x: 0.3, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27894396a1d418000800000000000000
+      internalID: 36395047825217650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suck-Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 9000
+        y: 0
+        width: 750
+        height: 480
+      alignment: 9
+      pivot: {x: 0.3, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24e7cf28a46e03250800000000000000
+      internalID: 5922486717691756098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suck-Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 9750
+        y: 0
+        width: 750
+        height: 480
+      alignment: 9
+      pivot: {x: 0.3, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 939b2b8794e9baf30800000000000000
+      internalID: 4587934683801762105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suck-Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 10500
+        y: 0
+        width: 750
+        height: 480
+      alignment: 9
+      pivot: {x: 0.3, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aad0dadda5a762d0800000000000000
+      internalID: -3285475237024441695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suck-Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 11250
+        y: 0
+        width: 750
+        height: 480
+      alignment: 9
+      pivot: {x: 0.3, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ea9939bb9a0b71a0800000000000000
+      internalID: -6810838347523974428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suck-Sheet_16
+      rect:
+        serializedVersion: 2
+        x: 12000
+        y: 0
+        width: 750
+        height: 480
+      alignment: 9
+      pivot: {x: 0.3, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5774df35482182a80800000000000000
+      internalID: -8491516737852979339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suck-Sheet_17
+      rect:
+        serializedVersion: 2
+        x: 12750
+        y: 0
+        width: 750
+        height: 480
+      alignment: 9
+      pivot: {x: 0.3, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48884ac84727a3b70800000000000000
+      internalID: 8879535460215720068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suck-Sheet_18
+      rect:
+        serializedVersion: 2
+        x: 13500
+        y: 0
+        width: 750
+        height: 480
+      alignment: 9
+      pivot: {x: 0.3, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eafffb526ecb2210800000000000000
+      internalID: 1309367038526880485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suck-Sheet_19
+      rect:
+        serializedVersion: 2
+        x: 14250
+        y: 0
+        width: 750
+        height: 480
+      alignment: 9
+      pivot: {x: 0.3, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8871d16b712d560d0800000000000000
+      internalID: -3430104541891324024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: suck-Sheet_20
+      rect:
+        serializedVersion: 2
+        x: 15000
+        y: 0
+        width: 750
+        height: 480
+      alignment: 9
+      pivot: {x: 0.3, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c69f06bfdcbaab50800000000000000
+      internalID: 6605299472510457540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 9f2f69ff2d362264b8ccb807b8c6101a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      suck-Sheet_0: -9071937863896100820
+      suck-Sheet_1: 7434371506067959906
+      suck-Sheet_10: 5936477049961242563
+      suck-Sheet_11: 36395047825217650
+      suck-Sheet_12: 5922486717691756098
+      suck-Sheet_13: 4587934683801762105
+      suck-Sheet_14: -3285475237024441695
+      suck-Sheet_15: -6810838347523974428
+      suck-Sheet_16: -8491516737852979339
+      suck-Sheet_17: 8879535460215720068
+      suck-Sheet_18: 1309367038526880485
+      suck-Sheet_19: -3430104541891324024
+      suck-Sheet_2: -8762320573400702880
+      suck-Sheet_20: 6605299472510457540
+      suck-Sheet_3: 1350144578850758255
+      suck-Sheet_4: -4340718812246056778
+      suck-Sheet_5: -3317469262131054132
+      suck-Sheet_6: -6760422517623848844
+      suck-Sheet_7: 6064795742451155118
+      suck-Sheet_8: -2374595115157263607
+      suck-Sheet_9: 2346146398293094891
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
