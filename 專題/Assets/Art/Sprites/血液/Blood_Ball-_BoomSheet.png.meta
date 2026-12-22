@@ -1,0 +1,527 @@
+fileFormatVersion: 2
+guid: 238ef12dd63592d4590c58849a6e8bea
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1742104450063543185
+    second: Blood_Ball-_BoomSheet_0
+  - first:
+      213: -4301465232196100202
+    second: Blood_Ball-_BoomSheet_1
+  - first:
+      213: 3682173952866899527
+    second: Blood_Ball-_BoomSheet_2
+  - first:
+      213: -4044982936756073922
+    second: Blood_Ball-_BoomSheet_3
+  - first:
+      213: -33950923953163245
+    second: Blood_Ball-_BoomSheet_4
+  - first:
+      213: -4084209505020196030
+    second: Blood_Ball-_BoomSheet_5
+  - first:
+      213: -7081279577762246044
+    second: Blood_Ball-_BoomSheet_6
+  - first:
+      213: -2047061672431955222
+    second: Blood_Ball-_BoomSheet_7
+  - first:
+      213: -7056167790023455324
+    second: Blood_Ball-_BoomSheet_8
+  - first:
+      213: 4308837709828646281
+    second: Blood_Ball-_BoomSheet_9
+  - first:
+      213: -1253208747702042732
+    second: Blood_Ball-_BoomSheet_10
+  - first:
+      213: 6516512111532699428
+    second: Blood_Ball-_BoomSheet_11
+  - first:
+      213: 7553181166229719924
+    second: Blood_Ball-_BoomSheet_12
+  - first:
+      213: -8713152857957317327
+    second: Blood_Ball-_BoomSheet_13
+  - first:
+      213: -7778656892227285834
+    second: Blood_Ball-_BoomSheet_14
+  - first:
+      213: 3507611364906247498
+    second: Blood_Ball-_BoomSheet_15
+  - first:
+      213: 8684409628549529966
+    second: Blood_Ball-_BoomSheet_16
+  - first:
+      213: 498798458976907913
+    second: Blood_Ball-_BoomSheet_17
+  - first:
+      213: -1689714459187298396
+    second: Blood_Ball-_BoomSheet_18
+  - first:
+      213: 5376525591280010756
+    second: Blood_Ball-_BoomSheet_19
+  - first:
+      213: -3362380486692340116
+    second: Blood_Ball-_BoomSheet_20
+  - first:
+      213: -4699530027323966145
+    second: Blood_Ball-_BoomSheet_21
+  - first:
+      213: 340772997122359107
+    second: Blood_Ball-_BoomSheet_22
+  - first:
+      213: -436176679875268215
+    second: Blood_Ball-_BoomSheet_23
+  - first:
+      213: 3929520924877786232
+    second: Blood_Ball-_BoomSheet_24
+  - first:
+      213: -3590976421377159625
+    second: Blood_Ball-_BoomSheet_25
+  - first:
+      213: -615867312972851078
+    second: Blood_Ball-_BoomSheet_26
+  - first:
+      213: 8256763897098810927
+    second: Blood_Ball-_BoomSheet_27
+  - first:
+      213: -2796651450530744200
+    second: Blood_Ball-_BoomSheet_28
+  - first:
+      213: 6538066522290076363
+    second: Blood_Ball-_BoomSheet_29
+  - first:
+      213: 8210968050608323386
+    second: Blood_Ball-_BoomSheet_30
+  - first:
+      213: 3142770292483014144
+    second: Blood_Ball-_BoomSheet_31
+  - first:
+      213: -6107122499577206846
+    second: Blood_Ball-_BoomSheet_32
+  - first:
+      213: -193886761580652376
+    second: Blood_Ball-_BoomSheet_33
+  - first:
+      213: 5761092030401502603
+    second: Blood_Ball-_BoomSheet_34
+  - first:
+      213: 87805150672867552
+    second: Blood_Ball-_BoomSheet_35
+  - first:
+      213: -6952230610212294898
+    second: Blood_Ball-_BoomSheet_36
+  - first:
+      213: 6509309696027270525
+    second: Blood_Ball-_BoomSheet_37
+  - first:
+      213: -3571215522197004387
+    second: Blood_Ball-_BoomSheet_38
+  - first:
+      213: 1112989735956229247
+    second: Blood_Ball-_BoomSheet_39
+  - first:
+      213: 5110711414663912793
+    second: Blood_Ball-_BoomSheet_40
+  - first:
+      213: -1274231062738700592
+    second: Blood_Ball-_BoomSheet_41
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Blood_Ball-_BoomSheet_0
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 420
+        width: 32
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70d2d035d2482ff47897dd124516c624
+      internalID: -1742104450063543185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood_Ball-_BoomSheet_1
+      rect:
+        serializedVersion: 2
+        x: 1328
+        y: 420
+        width: 32
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f46b6961ec60c62499dafc7cc0fc3e0f
+      internalID: -4301465232196100202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood_Ball-_BoomSheet_2
+      rect:
+        serializedVersion: 2
+        x: 2224
+        y: 420
+        width: 32
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77fd514515301644da42dc1264415429
+      internalID: 3682173952866899527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood_Ball-_BoomSheet_3
+      rect:
+        serializedVersion: 2
+        x: 3118
+        y: 420
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b590e716d7b3d634190aa0233d597716
+      internalID: -4044982936756073922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood_Ball-_BoomSheet_4
+      rect:
+        serializedVersion: 2
+        x: 3896
+        y: 346
+        width: 256
+        height: 230
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8712338eabdfb85419f00d5c4e26cb68
+      internalID: -33950923953163245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood_Ball-_BoomSheet_5
+      rect:
+        serializedVersion: 2
+        x: 4696
+        y: 224
+        width: 464
+        height: 488
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1885d2c0d4e3c1a4dae93f5e341c7619
+      internalID: -4084209505020196030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood_Ball-_BoomSheet_6
+      rect:
+        serializedVersion: 2
+        x: 5576
+        y: 208
+        width: 496
+        height: 528
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b1ad68294e78cc49bd721d90f6d39b5
+      internalID: -7081279577762246044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood_Ball-_BoomSheet_7
+      rect:
+        serializedVersion: 2
+        x: 6463
+        y: 200
+        width: 529
+        height: 560
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c50ef8a442dd4c342a944067ba3818d6
+      internalID: -2047061672431955222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood_Ball-_BoomSheet_8
+      rect:
+        serializedVersion: 2
+        x: 7359
+        y: 192
+        width: 537
+        height: 560
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0eb5a174aaf058b40a788419aaff4052
+      internalID: -7056167790023455324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood_Ball-_BoomSheet_9
+      rect:
+        serializedVersion: 2
+        x: 8424
+        y: 376
+        width: 176
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5824a6f8585e84843b1bb68a7f30868d
+      internalID: 4308837709828646281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood_Ball-_BoomSheet_10
+      rect:
+        serializedVersion: 2
+        x: 9344
+        y: 402
+        width: 128
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85a4f3d98a706e54f94edbbdcb6ecbdb
+      internalID: -1253208747702042732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e7880ca3f00a0f94dbfb64a3702ba2cc
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Blood_Ball-_BoomSheet_0: -1742104450063543185
+      Blood_Ball-_BoomSheet_1: -4301465232196100202
+      Blood_Ball-_BoomSheet_10: -1253208747702042732
+      Blood_Ball-_BoomSheet_11: 6516512111532699428
+      Blood_Ball-_BoomSheet_12: 7553181166229719924
+      Blood_Ball-_BoomSheet_13: -8713152857957317327
+      Blood_Ball-_BoomSheet_14: -7778656892227285834
+      Blood_Ball-_BoomSheet_15: 3507611364906247498
+      Blood_Ball-_BoomSheet_16: 8684409628549529966
+      Blood_Ball-_BoomSheet_17: 498798458976907913
+      Blood_Ball-_BoomSheet_18: -1689714459187298396
+      Blood_Ball-_BoomSheet_19: 5376525591280010756
+      Blood_Ball-_BoomSheet_2: 3682173952866899527
+      Blood_Ball-_BoomSheet_20: -3362380486692340116
+      Blood_Ball-_BoomSheet_21: -4699530027323966145
+      Blood_Ball-_BoomSheet_22: 340772997122359107
+      Blood_Ball-_BoomSheet_23: -436176679875268215
+      Blood_Ball-_BoomSheet_24: 3929520924877786232
+      Blood_Ball-_BoomSheet_25: -3590976421377159625
+      Blood_Ball-_BoomSheet_26: -615867312972851078
+      Blood_Ball-_BoomSheet_27: 8256763897098810927
+      Blood_Ball-_BoomSheet_28: -2796651450530744200
+      Blood_Ball-_BoomSheet_29: 6538066522290076363
+      Blood_Ball-_BoomSheet_3: -4044982936756073922
+      Blood_Ball-_BoomSheet_30: 8210968050608323386
+      Blood_Ball-_BoomSheet_31: 3142770292483014144
+      Blood_Ball-_BoomSheet_32: -6107122499577206846
+      Blood_Ball-_BoomSheet_33: -193886761580652376
+      Blood_Ball-_BoomSheet_34: 5761092030401502603
+      Blood_Ball-_BoomSheet_35: 87805150672867552
+      Blood_Ball-_BoomSheet_36: -6952230610212294898
+      Blood_Ball-_BoomSheet_37: 6509309696027270525
+      Blood_Ball-_BoomSheet_38: -3571215522197004387
+      Blood_Ball-_BoomSheet_39: 1112989735956229247
+      Blood_Ball-_BoomSheet_4: -33950923953163245
+      Blood_Ball-_BoomSheet_40: 5110711414663912793
+      Blood_Ball-_BoomSheet_41: -1274231062738700592
+      Blood_Ball-_BoomSheet_5: -4084209505020196030
+      Blood_Ball-_BoomSheet_6: -7081279577762246044
+      Blood_Ball-_BoomSheet_7: -2047061672431955222
+      Blood_Ball-_BoomSheet_8: -7056167790023455324
+      Blood_Ball-_BoomSheet_9: 4308837709828646281
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
