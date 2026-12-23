@@ -168,8 +168,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   bloodValue: 1
-  burstForceMin: 2
-  burstForceMax: 4
+  burstForceMin: 4
+  burstForceMax: 7
   burstSettleTime: 0.3
   hoverTime: 2
   blinkInterval: 0.1
