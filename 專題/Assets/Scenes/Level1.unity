@@ -199205,7 +199205,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c5ab8d5b47fe28e47b13db8641d7777d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  moveSpeed: 8
+  moveSpeed: 10
   acceleration: 60
   deceleration: 70
   jumpForce: 20
@@ -392116,7 +392116,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 32a09ce704ab5cb4583d72635914d84d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  template: "\u6309 E \u958B"
+  template: "\u6309 E \u958B\u9580"
   textGroup: {fileID: 1691994218}
   textLabel: {fileID: 677437308}
   fadeSpeed: 3
