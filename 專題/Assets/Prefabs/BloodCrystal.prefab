@@ -5012,6 +5012,8 @@ MonoBehaviour:
   - -45
   - 0
   - 45
+  - 20
+  - -20
   explodeAnimTime: 0.5
 --- !u!95 &3112765964366155483
 Animator:
